@@ -1,0 +1,12 @@
+{
+  "split_and_train_ids": "passed",
+  "score_identities": "passed",
+  "metrics_recomputed_from_scores": "passed",
+  "counts": "passed",
+  "cpu_mps_baseline_max_absolute_difference": {
+    "neg_nll": 3.981590270996094e-05,
+    "mink_10": 3.623962402166114e-05,
+    "minkpp_50": 3.522634506225586e-05,
+    "zlib": 1.620501279570724e-07
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "unit_tests_passed": 8,
+  "notebook_code_cells_executed": 25,
+  "notebook_error_outputs": 0,
+  "notebook_embedded_figures": 8,
+  "cpu_inference": "passed on a synthetic arithmetic example",
+  "smoke_epoch_boundary_resume": "passed on CPU after original MPS training",
+  "figure_review": "all 8 figures inspected",
+  "main_measurement_device": "mps"
+}

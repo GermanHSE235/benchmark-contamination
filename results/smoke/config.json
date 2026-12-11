@@ -1,0 +1,25 @@
+{
+  "seed": 42,
+  "model": "distilbert/distilgpt2",
+  "model_revision": "2290a62682d06624634c1f46a6ad5be0f47f38aa",
+  "dataset_revision": "740312add88f781978c0658806c59bc2815b9866",
+  "n_samples": 20,
+  "calibration_per_class": 4,
+  "max_length": 128,
+  "batch_size": 2,
+  "accumulation_steps": 4,
+  "learning_rate": 5e-05,
+  "weight_decay": 0.01,
+  "epochs": 1,
+  "checkpoints": [
+    0,
+    1
+  ],
+  "ks": [
+    10,
+    20,
+    30,
+    50
+  ],
+  "bootstrap_samples": 1000
+}

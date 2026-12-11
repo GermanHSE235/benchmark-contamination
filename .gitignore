@@ -1,0 +1,15 @@
+.local/
+.venv/
+__pycache__/
+.ipynb_checkpoints/
+.DS_Store
+.env*
+*.pt
+*.pth
+*.bin
+*.safetensors
+*.arrow
+*.parquet
+*.log
+*.partial.jsonl
+.idea/

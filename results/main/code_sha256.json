@@ -1,0 +1,11 @@
+{
+  "description": "Final reviewed implementation corresponding to the submitted results; later changes include resume and validation handling.",
+  "files": {
+    "src/config.py": "a91896255d140a188ad804baf19bd30ec5efa5aca1abf5ec9fedbad18f82e122",
+    "src/data_preparation.py": "cb179955621ed69c78d7b989fc444edcbbbabaee5841b57a510b0f6359262b6a",
+    "src/detectors.py": "4a3c4b7a807fc5ffd13e819f7dfac73b27dde4c53d0a67564933b96a04cd819b",
+    "src/train.py": "c726fd268174cd672e57a7b86d2635f8e4ae7d4f0363bf002177b4842fe084c7",
+    "src/evaluate.py": "d32210effccdf188d8bb2d8c2162d8f1e750df61e08d9ea52e9e192190ac4b61",
+    "src/run_experiment.py": "0831e365713c30c3a5dfbaba2a8203ee2340fd2f2c7bbbfeb360b7a017378ae8"
+  }
+}
