@@ -1,0 +1,16 @@
+{
+  "frame_sha256": "7717ca1deac8d8c7722e46bea9002cc34e4bea3e5cc3c555d77f1b1a4a2bdcc8",
+  "signature": {
+    "model_sha256": "e1ff18884359fe8beb795a5f414feb85a6ce3d929ad019c0d958c039d2b94a1b",
+    "epoch": 0,
+    "max_length": 512,
+    "dataset": "gsm8k",
+    "implementation": "extension-v1",
+    "method": "task",
+    "variant": "original",
+    "max_new_tokens": 128,
+    "label_scoring": "sum_logp",
+    "decoding": "greedy"
+  },
+  "n": 127
+}

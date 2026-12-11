@@ -12,3 +12,7 @@ ipykernel==6.29.5
 huggingface-hub==2.6.0
 tokenizers==0.23.3
 safetensors==0.8.0
+pyarrow==26.0.1
+jupyter-client==8.6.3
+ipython==9.1.0
+scipy==1.16.3

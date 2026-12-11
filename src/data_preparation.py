@@ -1,9 +1,4 @@
-"""Deterministic membership assignment and an independent detector split.
-
-All 300 assigned members are intentionally used for LM fine-tuning, including
-members reserved for detector evaluation. The detector's calibration split is
-distinct from its evaluation split; these are not LM train/validation splits.
-"""
+"""Dataset preparation and experimental splitting."""
 import argparse
 import hashlib
 from pathlib import Path
@@ -14,7 +9,7 @@ from .config import Config, ROOT
 
 
 def load_gsm8k():
-    # Read the user's existing immutable Arrow files without changing their cache.
+    # Load cached Arrow files.
     old = Path.home() / '.cache/huggingface/datasets/openai___gsm8k/main/0.0.0'
     revision = Config().dataset_revision
     folder = old / revision
@@ -30,7 +25,7 @@ def make_split(dataset, config):
     assert not frame.question.duplicated().any()
     assert config.n_samples % 2 == 0
     assert 0 < config.calibration_per_class < config.n_samples // 2
-    # Exactly preserves the sample and 300/300 allocation in the initial notebook.
+    # Split the sample into 300 members and 300 controls.
     selected = frame.sample(n=config.n_samples, random_state=config.seed).copy()
     selected.insert(0, 'example_id', selected.index)
     selected = selected.reset_index(drop=True)

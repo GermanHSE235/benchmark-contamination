@@ -1,0 +1,42 @@
+{
+  "automated_tests": {
+    "command": "python -m unittest discover -s tests -v",
+    "passed": 21,
+    "failed": 0
+  },
+  "notebook": {
+    "command": "python scripts/execute_notebook.py",
+    "clean_kernel": true,
+    "executed_code_cells": 20,
+    "meaningful_python_lines": 375,
+    "error_outputs": 0
+  },
+  "reproducibility": {
+    "1_setup_and_commands": "passed; README.md",
+    "2_pinned_dependencies": "passed; requirements.txt versions verified",
+    "3_executed_notebooks": "passed; Project.ipynb",
+    "4_submission_content": "passed; tracked and untracked intended files audited",
+    "5_split_evaluation_leakage": "passed; split, training IDs, calibration-only fitting and paired IDs validated"
+  },
+  "original_baseline": "byte-identical original results and figures",
+  "git_tag_submission_v1": "4664582cf4510bfec69e471d57d7a788374235bb",
+  "git_commit_push_publish": "not performed",
+  "figures_extension": 11,
+  "initial_host_memory_total_bytes": 38654705664,
+  "initial_host_memory_available_bytes": 12611584000,
+  "limitations": [
+    "controlled fine-tuning, unknown pretraining membership",
+    "restricted rule-based paraphrases; no human difficulty validation",
+    "GSM8K downstream floor effect and fixed 128-token cap",
+    "privileged corpus and original-model reference access",
+    "bootstrap conditional on fixed calibration and training; seed variability reported separately"
+  ],
+  "not_run": [
+    "second causal LM",
+    "SQuAD",
+    "translation/back-translation",
+    "additional exposure counts",
+    "question-only/answer-only contamination",
+    "training on paraphrases"
+  ]
+}

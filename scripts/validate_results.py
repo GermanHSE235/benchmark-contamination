@@ -1,4 +1,4 @@
-"""Audit scientific artifacts and optionally compare saved MPS scores with CPU."""
+"""Validate saved experimental results."""
 import argparse
 import json
 import sys

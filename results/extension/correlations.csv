@@ -1,0 +1,651 @@
+method_a,method_b,spearman,dataset
+1-gram,1-gram,1.0,gsm8k
+1-gram,2-gram,0.9536846340639396,gsm8k
+1-gram,3-gram,0.9270256173579005,gsm8k
+1-gram,4-gram,0.9002218657750192,gsm8k
+1-gram,5-gram,0.8928827610979604,gsm8k
+1-gram,Answer only,0.1768546153055349,gsm8k
+1-gram,Conditional mean,0.3449338168390315,gsm8k
+1-gram,Conditional sum,0.295251239877379,gsm8k
+1-gram,Ensemble reference-based,0.691645748435815,gsm8k
+1-gram,Ensemble reference-free,0.5504667842286719,gsm8k
+1-gram,Jaccard,0.965573867207491,gsm8k
+1-gram,Length only,-0.155410211976908,gsm8k
+1-gram,Min-K%,0.6041147144553995,gsm8k
+1-gram,Min-K%++,0.5696559108444024,gsm8k
+1-gram,NLL,0.5213116556436574,gsm8k
+1-gram,Question only,0.5026664571486823,gsm8k
+1-gram,Reference,0.5801601280354398,gsm8k
+1-gram,Semantic corpus,0.8313033511401541,gsm8k
+1-gram,Zlib,0.16951915276085824,gsm8k
+2-gram,1-gram,0.9536846340639396,gsm8k
+2-gram,2-gram,1.0,gsm8k
+2-gram,3-gram,0.9694835390432721,gsm8k
+2-gram,4-gram,0.9446977540228864,gsm8k
+2-gram,5-gram,0.9250526579469149,gsm8k
+2-gram,Answer only,0.1843231747748282,gsm8k
+2-gram,Conditional mean,0.34910014581354504,gsm8k
+2-gram,Conditional sum,0.26963937139865285,gsm8k
+2-gram,Ensemble reference-based,0.7022687090949913,gsm8k
+2-gram,Ensemble reference-free,0.5493931094518566,gsm8k
+2-gram,Jaccard,0.9366162839834999,gsm8k
+2-gram,Length only,-0.12043224362496154,gsm8k
+2-gram,Min-K%,0.5891338699061169,gsm8k
+2-gram,Min-K%++,0.5517290443648803,gsm8k
+2-gram,NLL,0.5172750317000006,gsm8k
+2-gram,Question only,0.5072350317037696,gsm8k
+2-gram,Reference,0.5621475927013736,gsm8k
+2-gram,Semantic corpus,0.8264142951286724,gsm8k
+2-gram,Zlib,0.2041479026935153,gsm8k
+3-gram,1-gram,0.9270256173579005,gsm8k
+3-gram,2-gram,0.9694835390432721,gsm8k
+3-gram,3-gram,1.0,gsm8k
+3-gram,4-gram,0.9835726079295642,gsm8k
+3-gram,5-gram,0.948355996586502,gsm8k
+3-gram,Answer only,0.19333195219353275,gsm8k
+3-gram,Conditional mean,0.34481696667796424,gsm8k
+3-gram,Conditional sum,0.24046597093899433,gsm8k
+3-gram,Ensemble reference-based,0.7009129794316961,gsm8k
+3-gram,Ensemble reference-free,0.5432812521614185,gsm8k
+3-gram,Jaccard,0.9184711577588411,gsm8k
+3-gram,Length only,-0.08528358368129785,gsm8k
+3-gram,Min-K%,0.5796714275292884,gsm8k
+3-gram,Min-K%++,0.5325878220716886,gsm8k
+3-gram,NLL,0.5036855734422842,gsm8k
+3-gram,Question only,0.49479679874269494,gsm8k
+3-gram,Reference,0.5334373310735121,gsm8k
+3-gram,Semantic corpus,0.8193988187239665,gsm8k
+3-gram,Zlib,0.2279125611352673,gsm8k
+4-gram,1-gram,0.9002218657750192,gsm8k
+4-gram,2-gram,0.9446977540228864,gsm8k
+4-gram,3-gram,0.9835726079295642,gsm8k
+4-gram,4-gram,1.0,gsm8k
+4-gram,5-gram,0.9617965058014039,gsm8k
+4-gram,Answer only,0.1974243330352325,gsm8k
+4-gram,Conditional mean,0.32639334249629165,gsm8k
+4-gram,Conditional sum,0.2061903427117156,gsm8k
+4-gram,Ensemble reference-based,0.7034002720747836,gsm8k
+4-gram,Ensemble reference-free,0.5370142576963688,gsm8k
+4-gram,Jaccard,0.9006512570333736,gsm8k
+4-gram,Length only,-0.04399929124595505,gsm8k
+4-gram,Min-K%,0.5659262471400113,gsm8k
+4-gram,Min-K%++,0.5171275643177193,gsm8k
+4-gram,NLL,0.4811633065775216,gsm8k
+4-gram,Question only,0.49732214280590636,gsm8k
+4-gram,Reference,0.49813154630541273,gsm8k
+4-gram,Semantic corpus,0.8155240821772317,gsm8k
+4-gram,Zlib,0.26918990294330597,gsm8k
+5-gram,1-gram,0.8928827610979604,gsm8k
+5-gram,2-gram,0.9250526579469149,gsm8k
+5-gram,3-gram,0.948355996586502,gsm8k
+5-gram,4-gram,0.9617965058014039,gsm8k
+5-gram,5-gram,1.0,gsm8k
+5-gram,Answer only,0.18354777082806678,gsm8k
+5-gram,Conditional mean,0.3065429666278257,gsm8k
+5-gram,Conditional sum,0.1773714583469635,gsm8k
+5-gram,Ensemble reference-based,0.7101762137229242,gsm8k
+5-gram,Ensemble reference-free,0.534693868172705,gsm8k
+5-gram,Jaccard,0.9069201316427988,gsm8k
+5-gram,Length only,-0.014844790207713985,gsm8k
+5-gram,Min-K%,0.5563697374796874,gsm8k
+5-gram,Min-K%++,0.511718508192984,gsm8k
+5-gram,NLL,0.46352882053726896,gsm8k
+5-gram,Question only,0.49993404758761223,gsm8k
+5-gram,Reference,0.4872671233497401,gsm8k
+5-gram,Semantic corpus,0.8395821447350734,gsm8k
+5-gram,Zlib,0.298888245086847,gsm8k
+Answer only,1-gram,0.1768546153055349,gsm8k
+Answer only,2-gram,0.1843231747748282,gsm8k
+Answer only,3-gram,0.19333195219353275,gsm8k
+Answer only,4-gram,0.1974243330352325,gsm8k
+Answer only,5-gram,0.18354777082806678,gsm8k
+Answer only,Answer only,1.0,gsm8k
+Answer only,Conditional mean,0.7393859336620854,gsm8k
+Answer only,Conditional sum,0.02795192469952937,gsm8k
+Answer only,Ensemble reference-based,0.4963362271014194,gsm8k
+Answer only,Ensemble reference-free,0.7879894249339059,gsm8k
+Answer only,Jaccard,0.18314018586114822,gsm8k
+Answer only,Length only,0.36746748294714554,gsm8k
+Answer only,Min-K%,0.620897005606285,gsm8k
+Answer only,Min-K%++,0.5798303114394465,gsm8k
+Answer only,NLL,0.7697176232351453,gsm8k
+Answer only,Question only,0.376306601916262,gsm8k
+Answer only,Reference,0.04915043219020119,gsm8k
+Answer only,Semantic corpus,0.21713298081556978,gsm8k
+Answer only,Zlib,0.6368797929987062,gsm8k
+Conditional mean,1-gram,0.3449338168390315,gsm8k
+Conditional mean,2-gram,0.34910014581354504,gsm8k
+Conditional mean,3-gram,0.34481696667796424,gsm8k
+Conditional mean,4-gram,0.32639334249629165,gsm8k
+Conditional mean,5-gram,0.3065429666278257,gsm8k
+Conditional mean,Answer only,0.7393859336620854,gsm8k
+Conditional mean,Conditional mean,1.0,gsm8k
+Conditional mean,Conditional sum,0.5263202895018094,gsm8k
+Conditional mean,Ensemble reference-based,0.5396225601410009,gsm8k
+Conditional mean,Ensemble reference-free,0.7976922355764724,gsm8k
+Conditional mean,Jaccard,0.32818712807254247,gsm8k
+Conditional mean,Length only,-0.09071057395961872,gsm8k
+Conditional mean,Min-K%,0.6803054394089963,gsm8k
+Conditional mean,Min-K%++,0.8119057619110119,gsm8k
+Conditional mean,NLL,0.8546828417677611,gsm8k
+Conditional mean,Question only,0.32448352802205016,gsm8k
+Conditional mean,Reference,0.41233570209813813,gsm8k
+Conditional mean,Semantic corpus,0.3357910467116427,gsm8k
+Conditional mean,Zlib,0.2924780154875968,gsm8k
+Conditional sum,1-gram,0.295251239877379,gsm8k
+Conditional sum,2-gram,0.26963937139865285,gsm8k
+Conditional sum,3-gram,0.24046597093899433,gsm8k
+Conditional sum,4-gram,0.2061903427117156,gsm8k
+Conditional sum,5-gram,0.1773714583469635,gsm8k
+Conditional sum,Answer only,0.02795192469952937,gsm8k
+Conditional sum,Conditional mean,0.5263202895018094,gsm8k
+Conditional sum,Conditional sum,1.0,gsm8k
+Conditional sum,Ensemble reference-based,0.15298370614816342,gsm8k
+Conditional sum,Ensemble reference-free,0.21405902536890856,gsm8k
+Conditional sum,Jaccard,0.24069728720134864,gsm8k
+Conditional sum,Length only,-0.8631519775921773,gsm8k
+Conditional sum,Min-K%,0.3079813623835149,gsm8k
+Conditional sum,Min-K%++,0.530160876005475,gsm8k
+Conditional sum,NLL,0.3453570959818499,gsm8k
+Conditional sum,Question only,0.08898636866480415,gsm8k
+Conditional sum,Reference,0.6739022743892149,gsm8k
+Conditional sum,Semantic corpus,0.21968432035532928,gsm8k
+Conditional sum,Zlib,-0.5019575122344515,gsm8k
+Ensemble reference-based,1-gram,0.691645748435815,gsm8k
+Ensemble reference-based,2-gram,0.7022687090949913,gsm8k
+Ensemble reference-based,3-gram,0.7009129794316961,gsm8k
+Ensemble reference-based,4-gram,0.7034002720747836,gsm8k
+Ensemble reference-based,5-gram,0.7101762137229242,gsm8k
+Ensemble reference-based,Answer only,0.4963362271014194,gsm8k
+Ensemble reference-based,Conditional mean,0.5396225601410009,gsm8k
+Ensemble reference-based,Conditional sum,0.15298370614816342,gsm8k
+Ensemble reference-based,Ensemble reference-based,1.0,gsm8k
+Ensemble reference-based,Ensemble reference-free,0.7599761873511709,gsm8k
+Ensemble reference-based,Jaccard,0.6981834346859883,gsm8k
+Ensemble reference-based,Length only,0.12374023182937026,gsm8k
+Ensemble reference-based,Min-K%,0.7509667560422253,gsm8k
+Ensemble reference-based,Min-K%++,0.6645440909005681,gsm8k
+Ensemble reference-based,NLL,0.6627905799411247,gsm8k
+Ensemble reference-based,Question only,0.472227513921962,gsm8k
+Ensemble reference-based,Reference,0.6112300076875481,gsm8k
+Ensemble reference-based,Semantic corpus,0.6819294688646941,gsm8k
+Ensemble reference-based,Zlib,0.512401140007125,gsm8k
+Ensemble reference-free,1-gram,0.5504667842286719,gsm8k
+Ensemble reference-free,2-gram,0.5493931094518566,gsm8k
+Ensemble reference-free,3-gram,0.5432812521614185,gsm8k
+Ensemble reference-free,4-gram,0.5370142576963688,gsm8k
+Ensemble reference-free,5-gram,0.534693868172705,gsm8k
+Ensemble reference-free,Answer only,0.7879894249339059,gsm8k
+Ensemble reference-free,Conditional mean,0.7976922355764724,gsm8k
+Ensemble reference-free,Conditional sum,0.21405902536890856,gsm8k
+Ensemble reference-free,Ensemble reference-based,0.7599761873511709,gsm8k
+Ensemble reference-free,Ensemble reference-free,1.0,gsm8k
+Ensemble reference-free,Jaccard,0.5560298823864667,gsm8k
+Ensemble reference-free,Length only,0.17769831058093175,gsm8k
+Ensemble reference-free,Min-K%,0.918538990868693,gsm8k
+Ensemble reference-free,Min-K%++,0.8604878780492378,gsm8k
+Ensemble reference-free,NLL,0.938602553765961,gsm8k
+Ensemble reference-free,Question only,0.636884855530347,gsm8k
+Ensemble reference-free,Reference,0.3255909099431871,gsm8k
+Ensemble reference-free,Semantic corpus,0.5518642446631291,gsm8k
+Ensemble reference-free,Zlib,0.6000146250914068,gsm8k
+Jaccard,1-gram,0.965573867207491,gsm8k
+Jaccard,2-gram,0.9366162839834999,gsm8k
+Jaccard,3-gram,0.9184711577588411,gsm8k
+Jaccard,4-gram,0.9006512570333736,gsm8k
+Jaccard,5-gram,0.9069201316427988,gsm8k
+Jaccard,Answer only,0.18314018586114822,gsm8k
+Jaccard,Conditional mean,0.32818712807254247,gsm8k
+Jaccard,Conditional sum,0.24069728720134864,gsm8k
+Jaccard,Ensemble reference-based,0.6981834346859883,gsm8k
+Jaccard,Ensemble reference-free,0.5560298823864667,gsm8k
+Jaccard,Jaccard,1.0,gsm8k
+Jaccard,Length only,-0.09242665311168376,gsm8k
+Jaccard,Min-K%,0.5979584286707986,gsm8k
+Jaccard,Min-K%++,0.5634121408900105,gsm8k
+Jaccard,NLL,0.4999935922459184,gsm8k
+Jaccard,Question only,0.5195302131452054,gsm8k
+Jaccard,Reference,0.5280612483701419,gsm8k
+Jaccard,Semantic corpus,0.8381536672107633,gsm8k
+Jaccard,Zlib,0.23140183738436348,gsm8k
+Length only,1-gram,-0.155410211976908,gsm8k
+Length only,2-gram,-0.12043224362496154,gsm8k
+Length only,3-gram,-0.08528358368129785,gsm8k
+Length only,4-gram,-0.04399929124595505,gsm8k
+Length only,5-gram,-0.014844790207713985,gsm8k
+Length only,Answer only,0.36746748294714554,gsm8k
+Length only,Conditional mean,-0.09071057395961872,gsm8k
+Length only,Conditional sum,-0.8631519775921773,gsm8k
+Length only,Ensemble reference-based,0.12374023182937026,gsm8k
+Length only,Ensemble reference-free,0.17769831058093175,gsm8k
+Length only,Jaccard,-0.09242665311168376,gsm8k
+Length only,Length only,1.0,gsm8k
+Length only,Min-K%,0.0013747591722214746,gsm8k
+Length only,Min-K%++,-0.1875350949607284,gsm8k
+Length only,NLL,0.028698660223876238,gsm8k
+Length only,Question only,0.10044723267138943,gsm8k
+Length only,Reference,-0.591290163764114,gsm8k
+Length only,Semantic corpus,-0.055175425926767496,gsm8k
+Length only,Zlib,0.8212356979319952,gsm8k
+Min-K%,1-gram,0.6041147144553995,gsm8k
+Min-K%,2-gram,0.5891338699061169,gsm8k
+Min-K%,3-gram,0.5796714275292884,gsm8k
+Min-K%,4-gram,0.5659262471400113,gsm8k
+Min-K%,5-gram,0.5563697374796874,gsm8k
+Min-K%,Answer only,0.620897005606285,gsm8k
+Min-K%,Conditional mean,0.6803054394089963,gsm8k
+Min-K%,Conditional sum,0.3079813623835149,gsm8k
+Min-K%,Ensemble reference-based,0.7509667560422253,gsm8k
+Min-K%,Ensemble reference-free,0.918538990868693,gsm8k
+Min-K%,Jaccard,0.5979584286707986,gsm8k
+Min-K%,Length only,0.0013747591722214746,gsm8k
+Min-K%,Min-K%,1.0,gsm8k
+Min-K%,Min-K%++,0.8140798379989875,gsm8k
+Min-K%,NLL,0.8559420996381227,gsm8k
+Min-K%,Question only,0.6353353458459116,gsm8k
+Min-K%,Reference,0.43157482234263966,gsm8k
+Min-K%,Semantic corpus,0.584120928300521,gsm8k
+Min-K%,Zlib,0.4126173288583054,gsm8k
+Min-K%++,1-gram,0.5696559108444024,gsm8k
+Min-K%++,2-gram,0.5517290443648803,gsm8k
+Min-K%++,3-gram,0.5325878220716886,gsm8k
+Min-K%++,4-gram,0.5171275643177193,gsm8k
+Min-K%++,5-gram,0.511718508192984,gsm8k
+Min-K%++,Answer only,0.5798303114394465,gsm8k
+Min-K%++,Conditional mean,0.8119057619110119,gsm8k
+Min-K%++,Conditional sum,0.530160876005475,gsm8k
+Min-K%++,Ensemble reference-based,0.6645440909005681,gsm8k
+Min-K%++,Ensemble reference-free,0.8604878780492378,gsm8k
+Min-K%++,Jaccard,0.5634121408900105,gsm8k
+Min-K%++,Length only,-0.1875350949607284,gsm8k
+Min-K%++,Min-K%,0.8140798379989875,gsm8k
+Min-K%++,Min-K%++,1.0,gsm8k
+Min-K%++,NLL,0.8199424371402321,gsm8k
+Min-K%++,Question only,0.4721120132000825,gsm8k
+Min-K%++,Reference,0.5588279301745636,gsm8k
+Min-K%++,Semantic corpus,0.5407066953327945,gsm8k
+Min-K%++,Zlib,0.25455346595916223,gsm8k
+NLL,1-gram,0.5213116556436574,gsm8k
+NLL,2-gram,0.5172750317000006,gsm8k
+NLL,3-gram,0.5036855734422842,gsm8k
+NLL,4-gram,0.4811633065775216,gsm8k
+NLL,5-gram,0.46352882053726896,gsm8k
+NLL,Answer only,0.7697176232351453,gsm8k
+NLL,Conditional mean,0.8546828417677611,gsm8k
+NLL,Conditional sum,0.3453570959818499,gsm8k
+NLL,Ensemble reference-based,0.6627905799411247,gsm8k
+NLL,Ensemble reference-free,0.938602553765961,gsm8k
+NLL,Jaccard,0.4999935922459184,gsm8k
+NLL,Length only,0.028698660223876238,gsm8k
+NLL,Min-K%,0.8559420996381227,gsm8k
+NLL,Min-K%++,0.8199424371402321,gsm8k
+NLL,NLL,1.0,gsm8k
+NLL,Question only,0.6144749029681436,gsm8k
+NLL,Reference,0.38820786379914873,gsm8k
+NLL,Semantic corpus,0.49079343634673267,gsm8k
+NLL,Zlib,0.4286888043050269,gsm8k
+Question only,1-gram,0.5026664571486823,gsm8k
+Question only,2-gram,0.5072350317037696,gsm8k
+Question only,3-gram,0.49479679874269494,gsm8k
+Question only,4-gram,0.49732214280590636,gsm8k
+Question only,5-gram,0.49993404758761223,gsm8k
+Question only,Answer only,0.376306601916262,gsm8k
+Question only,Conditional mean,0.32448352802205016,gsm8k
+Question only,Conditional sum,0.08898636866480415,gsm8k
+Question only,Ensemble reference-based,0.472227513921962,gsm8k
+Question only,Ensemble reference-free,0.636884855530347,gsm8k
+Question only,Jaccard,0.5195302131452054,gsm8k
+Question only,Length only,0.10044723267138943,gsm8k
+Question only,Min-K%,0.6353353458459116,gsm8k
+Question only,Min-K%++,0.4721120132000825,gsm8k
+Question only,NLL,0.6144749029681436,gsm8k
+Question only,Question only,1.0,gsm8k
+Question only,Reference,0.10222470140438378,gsm8k
+Question only,Semantic corpus,0.4801633395783328,gsm8k
+Question only,Zlib,0.4334503965649785,gsm8k
+Reference,1-gram,0.5801601280354398,gsm8k
+Reference,2-gram,0.5621475927013736,gsm8k
+Reference,3-gram,0.5334373310735121,gsm8k
+Reference,4-gram,0.49813154630541273,gsm8k
+Reference,5-gram,0.4872671233497401,gsm8k
+Reference,Answer only,0.04915043219020119,gsm8k
+Reference,Conditional mean,0.41233570209813813,gsm8k
+Reference,Conditional sum,0.6739022743892149,gsm8k
+Reference,Ensemble reference-based,0.6112300076875481,gsm8k
+Reference,Ensemble reference-free,0.3255909099431871,gsm8k
+Reference,Jaccard,0.5280612483701419,gsm8k
+Reference,Length only,-0.591290163764114,gsm8k
+Reference,Min-K%,0.43157482234263966,gsm8k
+Reference,Min-K%++,0.5588279301745636,gsm8k
+Reference,NLL,0.38820786379914873,gsm8k
+Reference,Question only,0.10222470140438378,gsm8k
+Reference,Reference,1.0,gsm8k
+Reference,Semantic corpus,0.5074606746563259,gsm8k
+Reference,Zlib,-0.2797590609941312,gsm8k
+Semantic corpus,1-gram,0.8313033511401541,gsm8k
+Semantic corpus,2-gram,0.8264142951286724,gsm8k
+Semantic corpus,3-gram,0.8193988187239665,gsm8k
+Semantic corpus,4-gram,0.8155240821772317,gsm8k
+Semantic corpus,5-gram,0.8395821447350734,gsm8k
+Semantic corpus,Answer only,0.21713298081556978,gsm8k
+Semantic corpus,Conditional mean,0.3357910467116427,gsm8k
+Semantic corpus,Conditional sum,0.21968432035532928,gsm8k
+Semantic corpus,Ensemble reference-based,0.6819294688646941,gsm8k
+Semantic corpus,Ensemble reference-free,0.5518642446631291,gsm8k
+Semantic corpus,Jaccard,0.8381536672107633,gsm8k
+Semantic corpus,Length only,-0.055175425926767496,gsm8k
+Semantic corpus,Min-K%,0.584120928300521,gsm8k
+Semantic corpus,Min-K%++,0.5407066953327945,gsm8k
+Semantic corpus,NLL,0.49079343634673267,gsm8k
+Semantic corpus,Question only,0.4801633395783328,gsm8k
+Semantic corpus,Reference,0.5074606746563259,gsm8k
+Semantic corpus,Semantic corpus,1.0,gsm8k
+Semantic corpus,Zlib,0.26438843420144237,gsm8k
+Zlib,1-gram,0.16951915276085824,gsm8k
+Zlib,2-gram,0.2041479026935153,gsm8k
+Zlib,3-gram,0.2279125611352673,gsm8k
+Zlib,4-gram,0.26918990294330597,gsm8k
+Zlib,5-gram,0.298888245086847,gsm8k
+Zlib,Answer only,0.6368797929987062,gsm8k
+Zlib,Conditional mean,0.2924780154875968,gsm8k
+Zlib,Conditional sum,-0.5019575122344515,gsm8k
+Zlib,Ensemble reference-based,0.512401140007125,gsm8k
+Zlib,Ensemble reference-free,0.6000146250914068,gsm8k
+Zlib,Jaccard,0.23140183738436348,gsm8k
+Zlib,Length only,0.8212356979319952,gsm8k
+Zlib,Min-K%,0.4126173288583054,gsm8k
+Zlib,Min-K%++,0.25455346595916223,gsm8k
+Zlib,NLL,0.4286888043050269,gsm8k
+Zlib,Question only,0.4334503965649785,gsm8k
+Zlib,Reference,-0.2797590609941312,gsm8k
+Zlib,Semantic corpus,0.26438843420144237,gsm8k
+Zlib,Zlib,1.0,gsm8k
+1-gram,1-gram,1.0,ag_news
+1-gram,2-gram,0.9237602703631573,ag_news
+1-gram,3-gram,0.8973339210333892,ag_news
+1-gram,4-gram,0.9114663537548393,ag_news
+1-gram,5-gram,0.9178928476172953,ag_news
+1-gram,Conditional mean,0.04029232970630053,ag_news
+1-gram,Conditional sum,0.04029232970630053,ag_news
+1-gram,Ensemble reference-based,0.8470230764754155,ag_news
+1-gram,Ensemble reference-free,0.7911164908925364,ag_news
+1-gram,Jaccard,0.9592014565445238,ag_news
+1-gram,Length only,-0.1261692253835387,ag_news
+1-gram,Min-K%,0.7975222943168506,ag_news
+1-gram,Min-K%++,0.7983445386969944,ag_news
+1-gram,NLL,0.7966782409717708,ag_news
+1-gram,Reference,0.8329790310976326,ag_news
+1-gram,Semantic corpus,0.827888249736257,ag_news
+1-gram,Zlib,0.5329461401638401,ag_news
+2-gram,1-gram,0.9237602703631573,ag_news
+2-gram,2-gram,1.0,ag_news
+2-gram,3-gram,0.9578324142861147,ag_news
+2-gram,4-gram,0.9397909669256115,ag_news
+2-gram,5-gram,0.9290660448522581,ag_news
+2-gram,Conditional mean,0.0820014170198045,ag_news
+2-gram,Conditional sum,0.0820014170198045,ag_news
+2-gram,Ensemble reference-based,0.8622073615600575,ag_news
+2-gram,Ensemble reference-free,0.8115390409080715,ag_news
+2-gram,Jaccard,0.929160863566355,ag_news
+2-gram,Length only,-0.011553905529294847,ag_news
+2-gram,Min-K%,0.8037351339468364,ag_news
+2-gram,Min-K%++,0.8005681898981725,ag_news
+2-gram,NLL,0.8063916547788659,ag_news
+2-gram,Reference,0.8163565080308888,ag_news
+2-gram,Semantic corpus,0.8293895158260941,ag_news
+2-gram,Zlib,0.59178792551375,ag_news
+3-gram,1-gram,0.8973339210333892,ag_news
+3-gram,2-gram,0.9578324142861147,ag_news
+3-gram,3-gram,1.0,ag_news
+3-gram,4-gram,0.9630331237841177,ag_news
+3-gram,5-gram,0.9424040443355562,ag_news
+3-gram,Conditional mean,0.08159421165300078,ag_news
+3-gram,Conditional sum,0.08159421165300078,ag_news
+3-gram,Ensemble reference-based,0.8485429609615547,ag_news
+3-gram,Ensemble reference-free,0.7960853648163719,ag_news
+3-gram,Jaccard,0.9148247979340481,ag_news
+3-gram,Length only,0.026135811594670374,ag_news
+3-gram,Min-K%,0.777606884814927,ag_news
+3-gram,Min-K%++,0.7784518028804587,ag_news
+3-gram,NLL,0.7776636190468523,ag_news
+3-gram,Reference,0.793426357963081,ag_news
+3-gram,Semantic corpus,0.8437538776074966,ag_news
+3-gram,Zlib,0.60839399039114,ag_news
+4-gram,1-gram,0.9114663537548393,ag_news
+4-gram,2-gram,0.9397909669256115,ag_news
+4-gram,3-gram,0.9630331237841177,ag_news
+4-gram,4-gram,1.0,ag_news
+4-gram,5-gram,0.9784687868323203,ag_news
+4-gram,Conditional mean,0.07930639665800826,ag_news
+4-gram,Conditional sum,0.07930639665800826,ag_news
+4-gram,Ensemble reference-based,0.8564718531118828,ag_news
+4-gram,Ensemble reference-free,0.8030622534260942,ag_news
+4-gram,Jaccard,0.9237203893122937,ag_news
+4-gram,Length only,-0.008952592336218312,ag_news
+4-gram,Min-K%,0.7815843786271418,ag_news
+4-gram,Min-K%++,0.7970530410151886,ag_news
+4-gram,NLL,0.7784761485353934,ag_news
+4-gram,Reference,0.8127479245634581,ag_news
+4-gram,Semantic corpus,0.855353338997928,ag_news
+4-gram,Zlib,0.6030793423093734,ag_news
+5-gram,1-gram,0.9178928476172953,ag_news
+5-gram,2-gram,0.9290660448522581,ag_news
+5-gram,3-gram,0.9424040443355562,ag_news
+5-gram,4-gram,0.9784687868323203,ag_news
+5-gram,5-gram,1.0,ag_news
+5-gram,Conditional mean,0.10562276703576011,ag_news
+5-gram,Conditional sum,0.10562276703576011,ag_news
+5-gram,Ensemble reference-based,0.8586341283150223,ag_news
+5-gram,Ensemble reference-free,0.810107290360195,ag_news
+5-gram,Jaccard,0.927608391290003,ag_news
+5-gram,Length only,-0.01716697965089863,ag_news
+5-gram,Min-K%,0.7891628360331246,ag_news
+5-gram,Min-K%++,0.8099079188037891,ag_news
+5-gram,NLL,0.7855845889222686,ag_news
+5-gram,Reference,0.8153302285149183,ag_news
+5-gram,Semantic corpus,0.8626566988334958,ag_news
+5-gram,Zlib,0.6057842593152699,ag_news
+Conditional mean,1-gram,0.04029232970630053,ag_news
+Conditional mean,2-gram,0.0820014170198045,ag_news
+Conditional mean,3-gram,0.08159421165300078,ag_news
+Conditional mean,4-gram,0.07930639665800826,ag_news
+Conditional mean,5-gram,0.10562276703576011,ag_news
+Conditional mean,Conditional mean,1.0,ag_news
+Conditional mean,Conditional sum,1.0,ag_news
+Conditional mean,Ensemble reference-based,0.10620679717255792,ag_news
+Conditional mean,Ensemble reference-free,0.09700090019005737,ag_news
+Conditional mean,Jaccard,0.07683938078678497,ag_news
+Conditional mean,Length only,0.06209069196410497,ag_news
+Conditional mean,Min-K%,0.09058585269352941,ag_news
+Conditional mean,Min-K%++,0.0378079808746656,ag_news
+Conditional mean,NLL,0.10444721648575654,ag_news
+Conditional mean,Reference,0.07991899157886966,ag_news
+Conditional mean,Semantic corpus,0.1801244068428201,ag_news
+Conditional mean,Zlib,0.11278677823124289,ag_news
+Conditional sum,1-gram,0.04029232970630053,ag_news
+Conditional sum,2-gram,0.0820014170198045,ag_news
+Conditional sum,3-gram,0.08159421165300078,ag_news
+Conditional sum,4-gram,0.07930639665800826,ag_news
+Conditional sum,5-gram,0.10562276703576011,ag_news
+Conditional sum,Conditional mean,1.0,ag_news
+Conditional sum,Conditional sum,1.0,ag_news
+Conditional sum,Ensemble reference-based,0.10620679717255792,ag_news
+Conditional sum,Ensemble reference-free,0.09700090019005737,ag_news
+Conditional sum,Jaccard,0.07683938078678497,ag_news
+Conditional sum,Length only,0.06209069196410497,ag_news
+Conditional sum,Min-K%,0.09058585269352941,ag_news
+Conditional sum,Min-K%++,0.0378079808746656,ag_news
+Conditional sum,NLL,0.10444721648575654,ag_news
+Conditional sum,Reference,0.07991899157886966,ag_news
+Conditional sum,Semantic corpus,0.1801244068428201,ag_news
+Conditional sum,Zlib,0.11278677823124289,ag_news
+Ensemble reference-based,1-gram,0.8470230764754155,ag_news
+Ensemble reference-based,2-gram,0.8622073615600575,ag_news
+Ensemble reference-based,3-gram,0.8485429609615547,ag_news
+Ensemble reference-based,4-gram,0.8564718531118828,ag_news
+Ensemble reference-based,5-gram,0.8586341283150223,ag_news
+Ensemble reference-based,Conditional mean,0.10620679717255792,ag_news
+Ensemble reference-based,Conditional sum,0.10620679717255792,ag_news
+Ensemble reference-based,Ensemble reference-based,1.0,ag_news
+Ensemble reference-based,Ensemble reference-free,0.9294249900171878,ag_news
+Ensemble reference-based,Jaccard,0.8490824714725325,ag_news
+Ensemble reference-based,Length only,0.09860353386240084,ag_news
+Ensemble reference-based,Min-K%,0.9210646018160038,ag_news
+Ensemble reference-based,Min-K%++,0.8481987534505807,ag_news
+Ensemble reference-based,NLL,0.9251471379711453,ag_news
+Ensemble reference-based,Reference,0.8876395423531659,ag_news
+Ensemble reference-based,Semantic corpus,0.7721021658045145,ag_news
+Ensemble reference-based,Zlib,0.7692260282296568,ag_news
+Ensemble reference-free,1-gram,0.7911164908925364,ag_news
+Ensemble reference-free,2-gram,0.8115390409080715,ag_news
+Ensemble reference-free,3-gram,0.7960853648163719,ag_news
+Ensemble reference-free,4-gram,0.8030622534260942,ag_news
+Ensemble reference-free,5-gram,0.810107290360195,ag_news
+Ensemble reference-free,Conditional mean,0.09700090019005737,ag_news
+Ensemble reference-free,Conditional sum,0.09700090019005737,ag_news
+Ensemble reference-free,Ensemble reference-based,0.9294249900171878,ag_news
+Ensemble reference-free,Ensemble reference-free,1.0,ag_news
+Ensemble reference-free,Jaccard,0.7949827091002556,ag_news
+Ensemble reference-free,Length only,0.14635423982355356,ag_news
+Ensemble reference-free,Min-K%,0.9577119394433932,ag_news
+Ensemble reference-free,Min-K%++,0.9159959374294693,ag_news
+Ensemble reference-free,NLL,0.958306567822358,ag_news
+Ensemble reference-free,Reference,0.694898348929669,ag_news
+Ensemble reference-free,Semantic corpus,0.7291378201149861,ag_news
+Ensemble reference-free,Zlib,0.8377063837913853,ag_news
+Jaccard,1-gram,0.9592014565445238,ag_news
+Jaccard,2-gram,0.929160863566355,ag_news
+Jaccard,3-gram,0.9148247979340481,ag_news
+Jaccard,4-gram,0.9237203893122937,ag_news
+Jaccard,5-gram,0.927608391290003,ag_news
+Jaccard,Conditional mean,0.07683938078678497,ag_news
+Jaccard,Conditional sum,0.07683938078678497,ag_news
+Jaccard,Ensemble reference-based,0.8490824714725325,ag_news
+Jaccard,Ensemble reference-free,0.7949827091002556,ag_news
+Jaccard,Jaccard,1.0,ag_news
+Jaccard,Length only,-0.002009886825639082,ag_news
+Jaccard,Min-K%,0.7903461699570866,ag_news
+Jaccard,Min-K%++,0.7831236187397702,ag_news
+Jaccard,NLL,0.7835101516767458,ag_news
+Jaccard,Reference,0.8004609898372707,ag_news
+Jaccard,Semantic corpus,0.8438118615808262,ag_news
+Jaccard,Zlib,0.5947632879982597,ag_news
+Length only,1-gram,-0.1261692253835387,ag_news
+Length only,2-gram,-0.011553905529294847,ag_news
+Length only,3-gram,0.026135811594670374,ag_news
+Length only,4-gram,-0.008952592336218312,ag_news
+Length only,5-gram,-0.01716697965089863,ag_news
+Length only,Conditional mean,0.06209069196410497,ag_news
+Length only,Conditional sum,0.06209069196410497,ag_news
+Length only,Ensemble reference-based,0.09860353386240084,ag_news
+Length only,Ensemble reference-free,0.14635423982355356,ag_news
+Length only,Jaccard,-0.002009886825639082,ag_news
+Length only,Length only,1.0,ag_news
+Length only,Min-K%,0.05161316042044006,ag_news
+Length only,Min-K%++,-0.057299370779559565,ag_news
+Length only,NLL,0.05201351826321274,ag_news
+Length only,Reference,-0.11717197428826326,ag_news
+Length only,Semantic corpus,-0.0053356085696516795,ag_news
+Length only,Zlib,0.5486122625528159,ag_news
+Min-K%,1-gram,0.7975222943168506,ag_news
+Min-K%,2-gram,0.8037351339468364,ag_news
+Min-K%,3-gram,0.777606884814927,ag_news
+Min-K%,4-gram,0.7815843786271418,ag_news
+Min-K%,5-gram,0.7891628360331246,ag_news
+Min-K%,Conditional mean,0.09058585269352941,ag_news
+Min-K%,Conditional sum,0.09058585269352941,ag_news
+Min-K%,Ensemble reference-based,0.9210646018160038,ag_news
+Min-K%,Ensemble reference-free,0.9577119394433932,ag_news
+Min-K%,Jaccard,0.7903461699570866,ag_news
+Min-K%,Length only,0.05161316042044006,ag_news
+Min-K%,Min-K%,1.0,ag_news
+Min-K%,Min-K%++,0.8628595982569142,ag_news
+Min-K%,NLL,0.9897368009861283,ag_news
+Min-K%,Reference,0.7121009045295925,ag_news
+Min-K%,Semantic corpus,0.7129597936440011,ag_news
+Min-K%,Zlib,0.7985841768086251,ag_news
+Min-K%++,1-gram,0.7983445386969944,ag_news
+Min-K%++,2-gram,0.8005681898981725,ag_news
+Min-K%++,3-gram,0.7784518028804587,ag_news
+Min-K%++,4-gram,0.7970530410151886,ag_news
+Min-K%++,5-gram,0.8099079188037891,ag_news
+Min-K%++,Conditional mean,0.0378079808746656,ag_news
+Min-K%++,Conditional sum,0.0378079808746656,ag_news
+Min-K%++,Ensemble reference-based,0.8481987534505807,ag_news
+Min-K%++,Ensemble reference-free,0.9159959374294693,ag_news
+Min-K%++,Jaccard,0.7831236187397702,ag_news
+Min-K%++,Length only,-0.057299370779559565,ag_news
+Min-K%++,Min-K%,0.8628595982569142,ag_news
+Min-K%++,Min-K%++,1.0,ag_news
+Min-K%++,NLL,0.8455068664386535,ag_news
+Min-K%++,Reference,0.6930432820014236,ag_news
+Min-K%++,Semantic corpus,0.7165394681097279,ag_news
+Min-K%++,Zlib,0.6202199690966858,ag_news
+NLL,1-gram,0.7966782409717708,ag_news
+NLL,2-gram,0.8063916547788659,ag_news
+NLL,3-gram,0.7776636190468523,ag_news
+NLL,4-gram,0.7784761485353934,ag_news
+NLL,5-gram,0.7855845889222686,ag_news
+NLL,Conditional mean,0.10444721648575654,ag_news
+NLL,Conditional sum,0.10444721648575654,ag_news
+NLL,Ensemble reference-based,0.9251471379711453,ag_news
+NLL,Ensemble reference-free,0.958306567822358,ag_news
+NLL,Jaccard,0.7835101516767458,ag_news
+NLL,Length only,0.05201351826321274,ag_news
+NLL,Min-K%,0.9897368009861283,ag_news
+NLL,Min-K%++,0.8455068664386535,ag_news
+NLL,NLL,1.0,ag_news
+NLL,Reference,0.7227868539384364,ag_news
+NLL,Semantic corpus,0.7143074920020634,ag_news
+NLL,Zlib,0.7949278633309607,ag_news
+Reference,1-gram,0.8329790310976326,ag_news
+Reference,2-gram,0.8163565080308888,ag_news
+Reference,3-gram,0.793426357963081,ag_news
+Reference,4-gram,0.8127479245634581,ag_news
+Reference,5-gram,0.8153302285149183,ag_news
+Reference,Conditional mean,0.07991899157886966,ag_news
+Reference,Conditional sum,0.07991899157886966,ag_news
+Reference,Ensemble reference-based,0.8876395423531659,ag_news
+Reference,Ensemble reference-free,0.694898348929669,ag_news
+Reference,Jaccard,0.8004609898372707,ag_news
+Reference,Length only,-0.11717197428826326,ag_news
+Reference,Min-K%,0.7121009045295925,ag_news
+Reference,Min-K%++,0.6930432820014236,ag_news
+Reference,NLL,0.7227868539384364,ag_news
+Reference,Reference,1.0,ag_news
+Reference,Semantic corpus,0.7283860102993863,ag_news
+Reference,Zlib,0.4559914234622129,ag_news
+Semantic corpus,1-gram,0.827888249736257,ag_news
+Semantic corpus,2-gram,0.8293895158260941,ag_news
+Semantic corpus,3-gram,0.8437538776074966,ag_news
+Semantic corpus,4-gram,0.855353338997928,ag_news
+Semantic corpus,5-gram,0.8626566988334958,ag_news
+Semantic corpus,Conditional mean,0.1801244068428201,ag_news
+Semantic corpus,Conditional sum,0.1801244068428201,ag_news
+Semantic corpus,Ensemble reference-based,0.7721021658045145,ag_news
+Semantic corpus,Ensemble reference-free,0.7291378201149861,ag_news
+Semantic corpus,Jaccard,0.8438118615808262,ag_news
+Semantic corpus,Length only,-0.0053356085696516795,ag_news
+Semantic corpus,Min-K%,0.7129597936440011,ag_news
+Semantic corpus,Min-K%++,0.7165394681097279,ag_news
+Semantic corpus,NLL,0.7143074920020634,ag_news
+Semantic corpus,Reference,0.7283860102993863,ag_news
+Semantic corpus,Semantic corpus,1.0,ag_news
+Semantic corpus,Zlib,0.5505879836026395,ag_news
+Zlib,1-gram,0.5329461401638401,ag_news
+Zlib,2-gram,0.59178792551375,ag_news
+Zlib,3-gram,0.60839399039114,ag_news
+Zlib,4-gram,0.6030793423093734,ag_news
+Zlib,5-gram,0.6057842593152699,ag_news
+Zlib,Conditional mean,0.11278677823124289,ag_news
+Zlib,Conditional sum,0.11278677823124289,ag_news
+Zlib,Ensemble reference-based,0.7692260282296568,ag_news
+Zlib,Ensemble reference-free,0.8377063837913853,ag_news
+Zlib,Jaccard,0.5947632879982597,ag_news
+Zlib,Length only,0.5486122625528159,ag_news
+Zlib,Min-K%,0.7985841768086251,ag_news
+Zlib,Min-K%++,0.6202199690966858,ag_news
+Zlib,NLL,0.7949278633309607,ag_news
+Zlib,Reference,0.4559914234622129,ag_news
+Zlib,Semantic corpus,0.5505879836026395,ag_news
+Zlib,Zlib,1.0,ag_news

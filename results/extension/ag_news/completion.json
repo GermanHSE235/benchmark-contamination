@@ -1,0 +1,6 @@
+{
+  "completed": true,
+  "epochs": 5,
+  "training_seconds": 15.414026207028655,
+  "device": "mps"
+}

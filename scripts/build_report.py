@@ -1,4 +1,4 @@
-"""Build result tables and the English report directly from saved measurements."""
+"""Generate the report from saved results."""
 import json
 import sys
 from pathlib import Path

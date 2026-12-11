@@ -1,0 +1,11 @@
+dataset,example_id,label,minority_votes,selection_rule,NLL,Min-K%,Min-K%++,Reference,Ensemble reference-free
+gsm8k,6,0,2,"most balanced votes, then ascending stable ID",True,False,True,True,False
+gsm8k,12,0,2,"most balanced votes, then ascending stable ID",False,True,False,True,False
+gsm8k,27,0,2,"most balanced votes, then ascending stable ID",False,True,False,True,False
+gsm8k,29,1,2,"most balanced votes, then ascending stable ID",True,False,False,True,False
+gsm8k,59,0,2,"most balanced votes, then ascending stable ID",False,False,True,True,False
+ag_news,10,0,2,"most balanced votes, then ascending stable ID",True,True,False,False,False
+ag_news,778,0,2,"most balanced votes, then ascending stable ID",True,False,False,True,False
+ag_news,2329,1,2,"most balanced votes, then ascending stable ID",True,False,False,True,False
+ag_news,2940,0,2,"most balanced votes, then ascending stable ID",True,True,False,False,False
+ag_news,2965,0,2,"most balanced votes, then ascending stable ID",True,False,False,False,True

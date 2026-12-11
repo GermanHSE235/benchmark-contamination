@@ -1,4 +1,4 @@
-"""Run every notebook cell using this interpreter and save outputs atomically."""
+"""Execute the notebook and save its outputs.."""
 import os
 import sys
 from pathlib import Path

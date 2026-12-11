@@ -1,4 +1,4 @@
-"""Small, explicit configuration; paths are relative to the repository root."""
+"""Experiment configuration and paths."""
 import os
 from pathlib import Path
 from dataclasses import dataclass, asdict

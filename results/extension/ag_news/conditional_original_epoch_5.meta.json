@@ -1,0 +1,13 @@
+{
+  "frame_sha256": "a1290ad490f2142ca173a9fe8b57b075dc410ba24b43001034c2c8f03ccd25ef",
+  "signature": {
+    "model_sha256": "a029495fbc2cdeb9dffa0ec1e2f16357d504eae5e95bcd08a748973b2f77154f",
+    "epoch": 5,
+    "max_length": 512,
+    "dataset": "ag_news",
+    "implementation": "extension-v1",
+    "method": "conditional",
+    "variant": "original"
+  },
+  "n": 400
+}

@@ -1,0 +1,15 @@
+{
+  "gsm8k_splits_transformations_repeats": "passed",
+  "ag_news_splits_transformations_repeats": "passed",
+  "all_detector_metrics_recomputed": "passed",
+  "prevalence_formula": "passed",
+  "downstream_metrics_recomputed": "passed",
+  "original_results_and_figures_unchanged": "passed",
+  "notebook": {
+    "code_cells": 20,
+    "meaningful_python_lines": 375,
+    "all_executed_without_errors": true
+  },
+  "submission_v1_commit": "4664582cf4510bfec69e471d57d7a788374235bb",
+  "figures": 11
+}

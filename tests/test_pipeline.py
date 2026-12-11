@@ -1,4 +1,4 @@
-"""Scientific correctness checks, independent of the actual experiment results."""
+"""Tests for the experimental pipeline."""
 import tempfile
 import unittest
 from pathlib import Path

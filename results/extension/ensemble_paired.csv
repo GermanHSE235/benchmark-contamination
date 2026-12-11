@@ -1,0 +1,5 @@
+dataset,comparison,comparator_selection,auc_difference,difference_ci_low,difference_ci_high,bootstrap_samples
+gsm8k,Ensemble reference-free minus Min-K%,calibration_auc,-0.01880000000000004,-0.04117562500000008,0.001552500000000046,1000
+gsm8k,Ensemble reference-based minus Min-K%,calibration_auc,0.08267500000000017,0.04767187499999992,0.11925375,1000
+ag_news,Ensemble reference-free minus Min-K%++,calibration_auc,-0.002083333333333437,-0.01986111111111111,0.017090277777777777,1000
+ag_news,Ensemble reference-based minus Min-K%++,calibration_auc,0.0280555555555555,0.009508680555555487,0.0502256944444444,1000

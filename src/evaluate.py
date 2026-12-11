@@ -1,4 +1,4 @@
-"""Calibrate only on calibration examples; report held-out detector metrics."""
+"""Detector calibration and evaluation."""
 import argparse
 from pathlib import Path
 import numpy as np
@@ -15,7 +15,7 @@ FAMILIES = {'NLL': ['neg_nll'], 'Min-K%': ['mink_10', 'mink_20', 'mink_30', 'min
 def calibrate(labels, scores):
     precision, recall, thresholds = precision_recall_curve(labels, scores)
     f1 = 2 * precision[:-1] * recall[:-1] / np.maximum(precision[:-1] + recall[:-1], 1e-12)
-    # Predeclared tie-break: the highest threshold among equal calibration F1s.
+    # Choose the highest threshold when F1 scores are equal.
     best = np.flatnonzero(np.isclose(f1, f1.max(), rtol=0, atol=1e-12))[-1]
     fpr, tpr, roc_thresholds = roc_curve(labels, scores, drop_intermediate=False)
     feasible = np.flatnonzero(fpr <= 0.05)
@@ -64,7 +64,7 @@ def evaluate_file(path, bootstrap_count=1000):
     for (epoch, mode), original in data[data.variant == 'original'].groupby(['epoch', 'mode']):
         calibration = original[original.partition == 'calibration']
         for family, candidates in FAMILIES.items():
-            # Candidate order gives the smallest K in an exact AUC tie.
+            # Prefer smaller K when AUC scores are equal.
             column = max(candidates, key=lambda c: roc_auc_score(calibration.label, calibration[c]))
             threshold, low_threshold = calibrate(calibration.label.to_numpy(), calibration[column].to_numpy())
             for variant, view in data[(data.epoch == epoch) & (data['mode'] == mode)].groupby('variant'):
@@ -102,7 +102,7 @@ def evaluate_directory(directory, bootstrap_count=1000):
     result = pd.concat(all_metrics, ignore_index=True)
     result.to_csv(directory / 'metrics.csv', index=False)
     pd.concat(all_candidates, ignore_index=True).to_csv(directory / 'k_sensitivity.csv', index=False)
-    # Calibration-derived length bins, never fitted using held-out labels/scores.
+    # Define length bins using calibration data only.
     length_rows = []
     for file in sorted(directory.glob('scores_epoch_*.csv')):
         data = pd.read_csv(file)

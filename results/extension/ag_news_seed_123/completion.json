@@ -1,0 +1,9 @@
+{
+  "completed": true,
+  "epochs": 5,
+  "training_seed": 123,
+  "assignment_seed": 42,
+  "training_seconds": 14.400961833976908,
+  "device": "mps",
+  "epoch_0_source": "results/extension/ag_news/scores_epoch_0.csv"
+}

@@ -1,0 +1,5 @@
+example_id,label,partition,conditional_mean,conditional_sum,answer_tokens,conditional_truncated
+486,1,calibration,-0.8962696194648743,-35.85078430175781,40,False
+96,0,evaluation,-0.904819130897522,-41.621681213378906,46,False
+306,0,calibration,-0.7777937650680542,-61.445709228515625,79,False
+677,1,evaluation,-1.4624509811401367,-77.50990295410156,53,False

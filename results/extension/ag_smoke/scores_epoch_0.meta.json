@@ -1,0 +1,40 @@
+{
+  "frame_sha256": "969068091ad9ca13561bf5a024b3bc2363013d92e3b2e7312a72aae48bbbf753",
+  "signature": {
+    "epoch": 0,
+    "config": {
+      "seed": 42,
+      "model": "distilbert/distilgpt2",
+      "model_revision": "2290a62682d06624634c1f46a6ad5be0f47f38aa",
+      "dataset_revision": "740312add88f781978c0658806c59bc2815b9866",
+      "n_samples": 400,
+      "calibration_per_class": 80,
+      "max_length": 512,
+      "batch_size": 4,
+      "accumulation_steps": 4,
+      "learning_rate": 5e-05,
+      "weight_decay": 0.01,
+      "epochs": 1,
+      "checkpoints": [
+        0,
+        1
+      ],
+      "ks": [
+        10,
+        20,
+        30,
+        50
+      ],
+      "bootstrap_samples": 1000,
+      "dataset": "fancyzhx/ag_news",
+      "frame_sha256": "969068091ad9ca13561bf5a024b3bc2363013d92e3b2e7312a72aae48bbbf753",
+      "assets": {
+        "id": "fancyzhx/ag_news",
+        "revision": "eb185aade064a813bc0b7f42de02595523103ca4",
+        "license": "unknown (dataset card)"
+      }
+    },
+    "method": "full-v1"
+  },
+  "n": 16
+}

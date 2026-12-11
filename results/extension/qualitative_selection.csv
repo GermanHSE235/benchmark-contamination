@@ -1,0 +1,17 @@
+dataset,method,outcome,selection_rule,example_id,label,score,threshold
+gsm8k,Ensemble reference-free,FN,nearest_threshold,952,1,0.443074665371883,0.45730745032545017
+gsm8k,Ensemble reference-free,FN,furthest_threshold,963,1,0.268394436338289,0.45730745032545017
+gsm8k,Ensemble reference-free,FP,nearest_threshold,1166,0,0.4581459420972874,0.45730745032545017
+gsm8k,Ensemble reference-free,FP,furthest_threshold,1175,0,0.699699005015427,0.45730745032545017
+gsm8k,Ensemble reference-free,TN,nearest_threshold,12,0,0.45581845834364887,0.45730745032545017
+gsm8k,Ensemble reference-free,TN,furthest_threshold,695,0,0.03540705549275104,0.45730745032545017
+gsm8k,Ensemble reference-free,TP,nearest_threshold,350,1,0.45749063542858615,0.45730745032545017
+gsm8k,Ensemble reference-free,TP,furthest_threshold,1090,1,0.7660216942096832,0.45730745032545017
+ag_news,Ensemble reference-free,FN,nearest_threshold,5302,1,0.5037355804058329,0.5059287672039313
+ag_news,Ensemble reference-free,FN,furthest_threshold,2922,1,0.01759219156496694,0.5059287672039313
+ag_news,Ensemble reference-free,FP,nearest_threshold,2965,0,0.5633825327219336,0.5059287672039313
+ag_news,Ensemble reference-free,FP,furthest_threshold,4083,0,0.9368137347373856,0.5059287672039313
+ag_news,Ensemble reference-free,TN,nearest_threshold,625,0,0.5030314548262487,0.5059287672039313
+ag_news,Ensemble reference-free,TN,furthest_threshold,2315,0,2.1539627097138885e-07,0.5059287672039313
+ag_news,Ensemble reference-free,TP,nearest_threshold,5416,1,0.5132810499299335,0.5059287672039313
+ag_news,Ensemble reference-free,TP,furthest_threshold,3201,1,0.9998626820219112,0.5059287672039313

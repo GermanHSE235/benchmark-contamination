@@ -1,7 +1,8 @@
-"""Token-probability detectors. Higher scores always indicate membership.
+"""Token probability-based contamination detectors.
 
-Independent batched implementation of published formulas; see SOURCES.md.
-Min-K%++ requires the entire vocabulary distribution, not just top-k API output.
+Higher scores indicate membership.
+Min-K%++ requires the full vocabulary distribution.
+See SOURCES.md for method references.
 """
 import math
 import time
@@ -48,7 +49,7 @@ def score_frame(model, tokenizer, frame, config, device, modes=('full',),
             ids = original_ids[:config.max_length]
             if len(ids) < 2:
                 raise ValueError('At least two tokens are required for scoring.')
-            # Normalize zlib by exactly the retained text, not an unscored suffix.
+            # Normalize using the scored text only.
             retained = tokenizer.decode(ids, clean_up_tokenization_spaces=False)
             entries.append((row, ids, len(original_ids), len(zlib.compress(retained.encode()))))
         entries.sort(key=lambda e: len(e[1]))
@@ -57,7 +58,7 @@ def score_frame(model, tokenizer, frame, config, device, modes=('full',),
             encoded = tokenizer.pad({'input_ids': [e[1] for e in batch]},
                                     padding=True, return_tensors='pt').to(device)
             logits = model(**encoded, use_cache=False).logits[:, :-1]
-            # Chunk positions: keep softmax/moment temporaries under ~100 MB.
+            # Process tokens in chunks to reduce memory usage.
             observed, means, variances = [], [], []
             for position in range(0, logits.shape[1], 32):
                 stats = token_statistics(logits[:, position:position + 32],

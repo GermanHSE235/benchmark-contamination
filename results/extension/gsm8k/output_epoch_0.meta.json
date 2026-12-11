@@ -1,0 +1,14 @@
+{
+  "frame_sha256": "bd626c260fd92c49d266acb325a1cd4681eb3fe25b7ba1035929b6cb0bc58a95",
+  "signature": {
+    "model_sha256": "e1ff18884359fe8beb795a5f414feb85a6ce3d929ad019c0d958c039d2b94a1b",
+    "epoch": 0,
+    "max_length": 512,
+    "dataset": "gsm8k",
+    "implementation": "extension-v1",
+    "method": "prefix",
+    "max_new_tokens": 20,
+    "cohort_seed": 2026
+  },
+  "n": 160
+}

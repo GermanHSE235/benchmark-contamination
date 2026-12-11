@@ -1,0 +1,9 @@
+[
+  {
+    "epoch": 1,
+    "training_nll": 4.800282063285995,
+    "tokens": 409,
+    "seconds": 0.6197432499902789,
+    "optimizer_steps": 1
+  }
+]

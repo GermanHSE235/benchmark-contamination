@@ -1,0 +1,51 @@
+dataset,method_a,method_b,disagreement_fraction
+gsm8k,NLL,NLL,0.0
+gsm8k,NLL,Min-K%,0.145
+gsm8k,NLL,Min-K%++,0.145
+gsm8k,NLL,Reference,0.2575
+gsm8k,NLL,Ensemble reference-free,0.0875
+gsm8k,Min-K%,NLL,0.145
+gsm8k,Min-K%,Min-K%,0.0
+gsm8k,Min-K%,Min-K%++,0.17
+gsm8k,Min-K%,Reference,0.2675
+gsm8k,Min-K%,Ensemble reference-free,0.1175
+gsm8k,Min-K%++,NLL,0.145
+gsm8k,Min-K%++,Min-K%,0.17
+gsm8k,Min-K%++,Min-K%++,0.0
+gsm8k,Min-K%++,Reference,0.2325
+gsm8k,Min-K%++,Ensemble reference-free,0.1375
+gsm8k,Reference,NLL,0.2575
+gsm8k,Reference,Min-K%,0.2675
+gsm8k,Reference,Min-K%++,0.2325
+gsm8k,Reference,Reference,0.0
+gsm8k,Reference,Ensemble reference-free,0.29
+gsm8k,Ensemble reference-free,NLL,0.0875
+gsm8k,Ensemble reference-free,Min-K%,0.1175
+gsm8k,Ensemble reference-free,Min-K%++,0.1375
+gsm8k,Ensemble reference-free,Reference,0.29
+gsm8k,Ensemble reference-free,Ensemble reference-free,0.0
+ag_news,NLL,NLL,0.0
+ag_news,NLL,Min-K%,0.05
+ag_news,NLL,Min-K%++,0.13333333333333333
+ag_news,NLL,Reference,0.15
+ag_news,NLL,Ensemble reference-free,0.08333333333333333
+ag_news,Min-K%,NLL,0.05
+ag_news,Min-K%,Min-K%,0.0
+ag_news,Min-K%,Min-K%++,0.11666666666666667
+ag_news,Min-K%,Reference,0.14166666666666666
+ag_news,Min-K%,Ensemble reference-free,0.075
+ag_news,Min-K%++,NLL,0.13333333333333333
+ag_news,Min-K%++,Min-K%,0.11666666666666667
+ag_news,Min-K%++,Min-K%++,0.0
+ag_news,Min-K%++,Reference,0.175
+ag_news,Min-K%++,Ensemble reference-free,0.08333333333333333
+ag_news,Reference,NLL,0.15
+ag_news,Reference,Min-K%,0.14166666666666666
+ag_news,Reference,Min-K%++,0.175
+ag_news,Reference,Reference,0.0
+ag_news,Reference,Ensemble reference-free,0.175
+ag_news,Ensemble reference-free,NLL,0.08333333333333333
+ag_news,Ensemble reference-free,Min-K%,0.075
+ag_news,Ensemble reference-free,Min-K%++,0.08333333333333333
+ag_news,Ensemble reference-free,Reference,0.175
+ag_news,Ensemble reference-free,Ensemble reference-free,0.0

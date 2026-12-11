@@ -1,326 +1,162 @@
 # Benchmark Contamination: Has the Model Already Seen the Test?
 
-**Author:** Shelepov German
+**German Shelepov | HSE University, Faculty of Computer Science | DSBA, NLP Project 13**
 
-**Course:** NLP, HSE Faculty of Computer Science, DSBA · Project 13
-
-**Date:** 11 December 2026
-
-**Status:** Completed controlled experiment; one model, one split, one training seed.
+11 December 2026
 
 ## Abstract
 
-We study whether probability-based detectors identify deliberately introduced
-benchmark exposure. DistilGPT2 is fine-tuned on 300 randomly assigned GSM8K test
-examples, with 300 examples from the same test split reserved as unexposed controls.
-Independent detector calibration and evaluation partitions contain 200 and 400
-examples respectively. We compare NLL, Min-K% Prob, Min-K%++, a before/after
-reference score, and zlib normalization at epochs 0, 1, 3, and 5.
-At the predefined final full-text endpoint, Min-K% has ROC-AUC
-0.833 (95% stratified bootstrap CI
-0.793–0.871).
-Detection increases with deliberate exposure, but ranking performance does not
-guarantee useful low-false-positive operation. Formatting changes shift calibrated
-thresholds substantially. These findings concern simulated fine-tuning membership,
-not evidence that the original model was pretrained on GSM8K.
+This project investigates whether a language model reveals that it has already seen benchmark examples. DistilGPT2 was fine-tuned separately on selected examples from GSM8K and AG News, while examples from the same datasets served as controls. We compare token probability methods, corpus matching, logistic regression ensembles and a text-generation baseline. After five epochs, Min-K% reaches a ROC-AUC of 0.833 on GSM8K, and Min-K%++ reaches 0.967 on AG News. Ensembles with access to the original model perform better than individual methods on both datasets. Formatting changes and limited syntactic rewrites reduce the reliability of some detectors. Although AG News classification accuracy improves after fine-tuning, the improvement is not greater for members than for controls. The results show that deliberate exposure can be detected in this setting, but do not establish original pretraining membership or benchmark score inflation.
 
-## 1. Research questions and scope
+## 1. Introduction
 
-1. Can five probability-based detector families separate deliberately exposed
-   examples from same-distribution controls?
-2. How does detection change with the number of fine-tuning epochs?
-3. How do K, text length, and the scored text component affect detection?
-4. Do scores and frozen thresholds survive a limited formatting change?
+Language models are trained on large collections of text that may include examples from public benchmarks. If a model has seen its test questions during training, benchmark scores may give an overly optimistic picture of its ability to generalize. Membership inference methods attempt to identify such examples using the model's probabilities or outputs [1–3].
 
-The outcome is membership in the deliberate fine-tuning set. We do not measure
-GSM8K solution accuracy, score inflation, or difficulty-preserving benchmark
-rewrites. DistilGPT2 is selected for affordable local experimentation, not strong
-mathematical reasoning. No factual claim is made about its original training
-membership for any particular GSM8K example.
+The main question is whether deliberately introduced contamination can be detected under controlled conditions. We also examine how detection changes with training exposure, whether methods work equally well on two different tasks, how rewriting affects their scores, and whether exposure improves downstream task accuracy.
 
-## 2. Data and leakage controls
+## 2. Data and experimental design
 
-GSM8K has 7,473 training and 1,319 test observations, with question and answer
-fields. The inspected test split has no missing values or duplicate questions.
-We preserve the initial notebook's Pandas `sample(n=600, random_state=42)` order:
-the first 300 are assigned members, the other 300 controls. Both groups therefore
-come from the same source distribution rather than different publication periods.
-The official GSM8K training set is inspected but is not used in fine-tuning.
+We use GSM8K for mathematical reasoning and AG News for four-class news classification. Both experiments start from the same pretrained DistilGPT2 model and use separate fine-tuning runs. Each selected example is assigned either to the member group, which is deliberately included in fine-tuning, or to the control group, which is excluded from it.
 
-An independent RNG at seed 43 assigns 100 members and 100 controls to detector
-calibration. The remaining 200 members and 200 controls form final evaluation.
-IDs, SHA-256 text hashes, labels and detector partitions are exported in
-`results/main/split_manifest.csv`; raw dataset files are excluded from Git.
+| Dataset | Members | Controls | Detector calibration | Detector evaluation |
+|---|---:|---:|---:|---:|
+| GSM8K | 300 | 300 | 200 | 400 |
+| AG News | 200 | 200 | 160 | 240 |
 
-All 300 assigned members, including the 200 detector-evaluation members, are
-intentionally trained on. This is necessary to define positive membership labels;
-the held-out boundary is between detector calibration and detector evaluation,
-not between LM training and positive evaluation examples. No control is used in
-fine-tuning. Tests assert split uniqueness, counts, and training membership.
-Semantic near-duplicate clustering was not performed; superficially different
-arithmetic templates can still share content.
+Both detector partitions are balanced by membership. AG News also has 100 examples per topic, with normalized duplicates removed before sampling. The assignment seed is fixed at 42. The detector evaluation members are intentionally included in language-model training: their exposure defines the positive class. Detector calibration and evaluation are separate; no evaluation labels are used to select detector parameters or thresholds. Controls are not necessarily absent from the model's original pretraining data.
 
-K is selected independently per checkpoint and text view by calibration ROC-AUC
-from {10, 20, 30, 50}; exact ties favor smaller K. Scores always point toward
-membership, with no orientation chosen from evaluation outcomes. A classification
-threshold maximizes calibration F1; exact ties favor the higher threshold.
-Training settings and the epoch-5/full-text primary endpoint are fixed before
-the main run. All checkpoint results are reported rather than choosing an epoch
-using final evaluation labels. K and length analyses of held-out data are
-descriptive, not additional tuning steps.
+<!-- pagebreak -->
 
 ## 3. Methods
 
-Let `l_t = log p(x_t | x_<t)` for the T predicted tokens. The first token is
-unscored; padding is excluded from all scores and the training loss.
+### 3.1 Model training
 
-| Detector | Membership-positive score |
-| --- | --- |
-| NLL / perplexity | `mean(l_t)`; `PPL = exp(-mean(l_t))` is also saved |
-| Min-K% Prob | Mean of the lowest `max(1, floor(K*T/100))` observed log probabilities |
-| Min-K%++ | Mean of the lowest K% of `(l_t - mu_t) / sqrt(var_t)` |
-| Reference | `NLL_original - NLL_target` for the same text |
-| Zlib | `mean(l_t) / compressed_UTF8_bytes` |
+DistilGPT2 is fine-tuned for five epochs using AdamW, a learning rate of 5 × 10⁻⁵, weight decay of 0.01, batch size 4, gradient accumulation over four batches and gradient clipping at 1.0. The maximum sequence length is 512 tokens. Scores are measured at epochs 0, 1, 3 and 5. The main comparisons use training seed 42; additional runs with seeds 123 and 2026 measure variation in optimization while keeping the data split fixed.
 
-For Min-K%++, `mu_t = sum_v p_t(v) log p_t(v)` and
-`var_t = sum_v p_t(v) log(p_t(v))**2 - mu_t**2`, over the complete vocabulary.
-Variance is floored at 1e-8 for numerical stability. Standardization precedes
-the lowest-K selection. Float32 moments are computed in position chunks to limit
-temporary memory. This detector requires full logits/probabilities; a text-only
-API or top-k log-probability API is insufficient for the exact method.
+### 3.2 Detection methods
 
-The reference is the exact untouched starting model, a privileged before/after
-baseline. It isolates change after exposure but is not a generally available
-black-box detector. At epoch 0 its scores are identically zero, so ROC-AUC and AP
-are exactly 0.5. Zlib follows the author implementation's mean-NLL convention,
-which can have strong length dependence; it is not a normalized total codelength.
+Let ℓₜ = log P(xₜ | x₁, …, xₜ₋₁) be the log probability of an observed token. The first token and padding are excluded. All detection scores are oriented so that larger values suggest membership.
 
-Full text uses `Question: <question>\nAnswer: <answer>`. Question-only and
-answer-only views score each field as a standalone sequence, without template
-prefixes. Answer-only is not conditional answer likelihood given the question.
-Model training always uses full text, so view differences also involve a context
-and formatting shift. A 512-token right-truncation cap is applied consistently;
-none of the 600 original full texts or their scored views was truncated.
+| Method | How the score is calculated |
+|---|---|
+| NLL / perplexity | NLL = −mean(ℓₜ); PPL = exp(NLL). The score is −NLL. |
+| Min-K% Prob [1] | Average the lowest K% of observed token log probabilities (at least one token). |
+| Min-K%++ [2] | Standardize each log probability, then average the lowest K% of standardized values. |
+| Reference model | NLL of the original model minus NLL of the fine-tuned model. |
+| Zlib | Divide negative NLL by the compressed byte length of the scored text. |
+| Conditional likelihood | Score the answer tokens given the question, using their mean or sum. |
 
-## 4. Training, implementation and reproducibility
+Min-K%++ uses zₜ = (ℓₜ − μₜ) / √max(σₜ², 10⁻⁸), where μₜ and σₜ² are the mean and variance of log probabilities under the model's full vocabulary distribution at that position. It therefore needs more information than an API returning only a few token probabilities.
 
-DistilGPT2 revision `2290a62682d06624634c1f46a6ad5be0f47f38aa` and GSM8K revision
-`740312add88f781978c0658806c59bc2815b9866` are pinned. Full-parameter causal LM
-fine-tuning uses float32, AdamW (learning rate 5e-5, weight decay 0.01), batch 4,
-gradient accumulation 4, clipping norm 1.0, and five epochs. Gradients are weighted
-by actual token counts within an accumulation group, including the final partial
-group. There are 19 optimizer updates and 48,160 predicted training tokens per epoch.
-Dropout/order seeds are fixed per epoch, enabling reproducible epoch-boundary resume
-on a fixed backend. Backend determinism is not guaranteed across hardware.
+We also compare 1- to 5-gram containment, unigram Jaccard similarity and cosine similarity between MiniLM embeddings. Each score is the maximum similarity to a document in the known fine-tuning corpus. These methods have access to the actual member texts, so they are not independent external detectors. The reference method similarly requires the original model. Logistic regression combines detection scores in two ensembles, one with and one without the original-model reference score. Neither ensemble uses known-corpus matching scores.
 
-The actual run used Apple MPS, Python 3.12.2, PyTorch 2.15.0, and Transformers
-5.27.0. Training took 46.8 seconds; the main invocation
-after model loading took 85.5 seconds, including
-baseline/checkpoint scoring and checkpoint I/O but excluding later bootstrap,
-formatting, figure, and notebook generation. These are measurements from this
-machine, not general runtime guarantees.
+Finally, an output-only experiment gives the model the first half of a text and compares its greedy continuation with the next 20 original tokens. Exact match, token overlap and edit similarity are used as scores. This is a simplified reconstruction experiment inspired by Testset Slot Guessing [5].
 
-| epoch | training_nll | seconds | optimizer_steps |
-| --- | --- | --- | --- |
-| 1 | 2.903 | 12.761 | 19 |
-| 2 | 2.338 | 8.804 | 19 |
-| 3 | 2.109 | 8.459 | 19 |
-| 4 | 1.985 | 8.426 | 19 |
-| 5 | 1.890 | 8.380 | 19 |
+### 3.3 Evaluation
 
-A 20-example smoke test completed first. Eight automated tests cover moment
-formulas, K selection, score direction, split reproducibility, control exclusion,
-next-token shifting/padding, constant-reference behavior, and the inability of
-evaluation labels to change detector settings. Scores are saved after each batch,
-and the latest training state after each epoch. Exact commands are in README.md.
-Only measured scores, aggregate tables and figures enter Git; local weights and
-raw dataset caches do not.
+We select K from {10, 20, 30, 50} by calibration ROC-AUC and choose classification thresholds by calibration F1. Ensemble scaling, regularization selection (four-fold cross-validation) and threshold selection also use calibration data only. The reference-free ensemble uses fixed K = 20 features. We report ROC-AUC, precision, recall, F1, average precision and low-FPR sensitivity. AUC measures ranking, whereas a fixed threshold determines actual classification decisions. Confidence intervals use 1,000 stratified bootstrap resamples of evaluation IDs; trained models and calibration settings are held fixed.
 
-## 5. Evaluation protocol
+<!-- pagebreak -->
 
-We report ROC-AUC, average precision (AP), precision, recall, F1, and TPR at
-empirical evaluation FPR <= 5%. Precision/recall/F1 use a fixed calibration-derived
-threshold. AP's reference prevalence is 50%; precision would change at other
-membership prevalences. The ROC-based TPR@5% is a descriptive curve statistic,
-not a threshold chosen for deployment. We separately report TPR and FPR at a
-threshold chosen using calibration negatives only for the FPR constraint and
-calibration positives to maximize feasible TPR.
+## 4. Detection results
 
-95% percentile intervals use 1,000 stratified bootstrap resamples of the 400
-evaluation examples, with calibration and fitted models held fixed. This preserves
-200 members/200 controls in each draw. Intervals do not include randomness in
-membership allocation, training, calibration, or K selection. At 200 evaluation
-controls, empirical FPR has resolution 0.5 percentage points. At 100 calibration
-controls, the 5% constraint represents only five examples and is noisy. Paired
-comparisons resample the same IDs for both scores. Multiple exploratory comparisons
-are not multiplicity-corrected; intervals are not universal significance claims.
+### 4.1 Comparison across datasets
 
-## 6. Actual results
+The table reports ROC-AUC after five epochs, using original texts and training seed 42. A score of 0.5 corresponds to chance-level ranking.
 
-### Primary endpoint: epoch 5, original full text
+| Method | GSM8K | AG News |
+|---|---:|---:|
+| NLL | 0.770 | 0.953 |
+| Min-K% Prob | 0.833 | 0.955 |
+| Min-K%++ | 0.813 | 0.967 |
+| Reference model | 0.795 | 0.975 |
+| Zlib | 0.659 | 0.843 |
+| Conditional mean likelihood | 0.679 | 0.553 |
+| Length-only baseline | 0.469 | 0.479 |
+| Ensemble without reference | 0.814 | 0.965 |
+| Ensemble with reference | 0.916 | 0.995 |
 
-| method | score_column | roc_auc | 95% AUC CI | average_precision | precision | recall | f1 | tpr_at_5pct_fpr |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| NLL | neg_nll | 0.770 | [0.724, 0.815] | 0.738 | 0.635 | 0.930 | 0.755 | 0.210 |
-| Min-K% | mink_10 | 0.833 | [0.793, 0.871] | 0.807 | 0.700 | 0.900 | 0.788 | 0.260 |
-| Min-K%++ | minkpp_50 | 0.813 | [0.772, 0.850] | 0.797 | 0.652 | 0.910 | 0.760 | 0.320 |
-| Reference | reference | 0.795 | [0.751, 0.836] | 0.773 | 0.623 | 0.965 | 0.757 | 0.240 |
-| Zlib | zlib | 0.659 | [0.608, 0.710] | 0.643 | 0.557 | 0.825 | 0.665 | 0.120 |
+Min-K% is the strongest individual reference-free method on GSM8K (95% CI: 0.793–0.871). Min-K%++ is strongest in the same category on AG News (95% CI: 0.943–0.986). The reference-free ensemble does not clearly improve on the best calibration-selected individual method. In contrast, adding reference scores increases AUC by 0.083 on GSM8K (paired 95% CI: 0.048–0.119) and 0.028 on AG News (0.010–0.050) relative to those individual comparators.
 
-![ROC and precision–recall curves](figures/roc_pr.png)
+### 4.2 Effect of exposure and training seeds
 
-Min-K% has the largest point-estimate full-text AUC in this run. Its calibrated K
-is 10%; Min-K%++ selects 50%. The paired AUC difference (Min-K% minus Min-K%++) is
-0.020, CI [-0.012, 0.051].
-The paired interval includes zero, so this run does not establish a clear difference.
-Min-K%++ has higher empirical TPR@5% FPR than Min-K%, illustrating that global
-ranking and the low-FPR operating region can favor different methods.
+![Detection performance by epoch](figures/extension/epoch_sensitivity.png)
 
-![Method comparison](figures/method_comparison.png)
+*Figure 1. ROC-AUC at four checkpoints, training seed 42. Source: saved experimental results.*
 
-### Exposure trajectory
+Before fine-tuning, probability-based methods are close to chance on the randomly assigned labels. Detection improves as exposure increases. Across the three training seeds, final Min-K% AUC on GSM8K is 0.836 ± 0.003 (mean ± sample SD); Min-K%++ on AG News is 0.968 ± 0.002. These runs show stability to training seeds for the fixed assignment, not stability to different data splits.
 
-| Method | Epoch 0 | Epoch 1 | Epoch 3 | Epoch 5 |
-| --- | --- | --- | --- | --- |
-| Min-K% | 0.463 | 0.580 | 0.728 | 0.833 |
-| Min-K%++ | 0.500 | 0.560 | 0.692 | 0.813 |
-| NLL | 0.454 | 0.528 | 0.664 | 0.770 |
-| Reference | 0.500 | 0.603 | 0.704 | 0.795 |
-| Zlib | 0.478 | 0.504 | 0.580 | 0.659 |
+AG News is easier to distinguish in these experiments, but the datasets differ in text length, task format and token exposure. The difference cannot be attributed to task type alone. Corpus matching achieves AUC 1.0 on original texts because member examples can match themselves. Output-only reconstruction is much weaker: final suffix overlap and edit scores give AUCs between 0.461 and 0.549 across both datasets. Exact suffix matching gives 0.5 on both.
 
-At epoch 0, assigned future-member labels are near chance for reference-free
-scores, as expected from random assignment. After exposure, separation strengthens.
-This supports a deliberate-training effect in this controlled setup, but does
-not identify pre-existing contamination or establish effects across random seeds.
+<!-- pagebreak -->
 
-![Epoch effects](figures/epoch_effect.png)
+## 5. Robustness and downstream performance
 
-### Calibration transfer to held-out examples
+### 5.1 Formatting and syntactic rewrites
 
-| method | calibrated_low_fpr_tpr | calibrated_low_fpr_fpr |
-| --- | --- | --- |
-| NLL | 0.180 | 0.045 |
-| Min-K% | 0.275 | 0.055 |
-| Min-K%++ | 0.210 | 0.020 |
-| Reference | 0.135 | 0.015 |
-| Zlib | 0.165 | 0.070 |
+We first change whitespace and the Question/Answer labels on GSM8K. We then apply restricted syntactic rules that rewrite supported questions as instructions, inspired by work on rephrased benchmarks [4]. Rewrites must preserve numbers and answers, have MiniLM cosine similarity of at least 0.90 and a length ratio between 0.75 and 1.35. Only 190 of 600 examples pass the syntactic checks, including 127 evaluation examples (73 members and 54 controls). Comparisons use identical IDs before and after each change.
 
-Calibration FPR <= 5% does not ensure evaluation FPR <= 5%. For example, the
-original full-text Min-K% threshold gives evaluation FPR 5.5%, while the zlib
-threshold gives 7.0%. The evaluation ROC metric and these deployable thresholds
-must not be conflated.
+| GSM8K Min-K% experiment | Original AUC | Modified AUC | Change |
+|---|---:|---:|---:|
+| Formatting (400 examples) | 0.833 | 0.769 | −0.065 |
+| Syntactic rewrite (127 examples) | 0.739 | 0.693 | −0.046 |
 
-### Text component, K, and length
+Formatting decreases AUC (paired 95% CI for the change: −0.098 to −0.036) and reduces F1 from 0.788 to 0.446 at the original threshold. The syntactic rewrite has a smaller, uncertain effect (95% CI: −0.097 to 0.002). We cannot claim a clear reduction for the latter. The lower original AUC on the rewritten subset also shows why the full sample is not a suitable comparison. Automatic checks do not prove equal mathematical difficulty; translation was not tested.
 
-| method | answer | full | question |
-| --- | --- | --- | --- |
-| Min-K% | 0.691 | 0.833 | 0.795 |
-| Min-K%++ | 0.653 | 0.813 | 0.798 |
-| NLL | 0.599 | 0.770 | 0.784 |
-| Reference | 0.678 | 0.795 | 0.927 |
-| Zlib | 0.540 | 0.659 | 0.627 |
+### 5.2 Does contamination increase benchmark accuracy?
 
-Question-only reference scoring reaches AUC 0.927, while answer-only detectors
-are weaker. This is a secondary view comparison, not a new selected primary
-endpoint. It may reflect differences in repeated arithmetic templates, reference
-normalization, and context; this run does not isolate a causal mechanism.
+Membership detection and task performance are different outcomes. For AG News, we choose among four labels by conditional likelihood. For GSM8K, we generate solutions greedily and extract numerical answers, with a 128-token generation limit.
 
-![Text views](figures/text_views.png)
+| AG News accuracy | Members | Controls |
+|---|---:|---:|
+| Original model (epoch 0) | 57.5% | 50.8% |
+| Fine-tuned model (epoch 5) | 90.8% | 86.7% |
+| Fine-tuned, changed formatting | 76.7% | 66.7% |
+| Gain, original text | +33.3 pp | +35.8 pp |
 
-![Sensitivity to K](figures/k_sensitivity.png)
+Both groups improve on original texts. The difference between their gains is −2.5 percentage points (95% CI: −16.7 to +10.0 pp), providing no clear evidence of a greater gain on members. Formatting lowers accuracy in both groups; this does not establish a change caused by contamination alone.
 
-Length strata use calibration-token-count tertiles and are evaluated only on
-held-out originals. Group sizes and AUCs are in `length_analysis.csv`. These are
-descriptive subgroups with smaller sample sizes, not independently powered tests.
-Zlib's length-dependent normalization warrants caution.
+For GSM8K, accuracy on the 127 paired evaluation examples remains between 0% and 3.7% across all reported conditions. Every generation reaches the token limit. This floor effect and the difficulty of answer extraction prevent a reliable conclusion about mathematical accuracy inflation or the effect of rewriting on difficulty.
 
-![Length sensitivity](figures/length_effect.png)
+### 5.3 Practical false-positive rates
 
-### Limited formatting robustness
+At the GSM8K Min-K% threshold selected to target a calibration FPR of at most 5%, the evaluation TPR is 27.5% and FPR is 5.5%. After formatting, the same threshold detects no members. At the ordinary F1-selected threshold, TPR is 90% and FPR is 38.5%; if only 1% of a real benchmark were contaminated, Bayes' rule gives expected precision of about 2.3%, assuming the same conditional rates. High AUC alone is therefore not sufficient for practical screening.
 
-We collapse whitespace and change only `Question:`/`Answer:` labels to
-`Problem:`/`Solution:`. The question, numerical values, reasoning and final answer
-are otherwise retained. Both member and control examples undergo the same change.
-Both target and reference models score the changed text. Original calibration
-K and thresholds remain frozen; no transformed example is used to recalibrate.
-This is a formatting stress test, not paraphrasing or translation.
+<!-- pagebreak -->
 
-| method | variant | roc_auc | f1 | calibrated_low_fpr_tpr | calibrated_low_fpr_fpr |
-| --- | --- | --- | --- | --- | --- |
-| NLL | format | 0.752 | 0.639 | 0.020 | 0.000 |
-| NLL | original | 0.770 | 0.755 | 0.180 | 0.045 |
-| Min-K% | format | 0.769 | 0.446 | 0.000 | 0.000 |
-| Min-K% | original | 0.833 | 0.788 | 0.275 | 0.055 |
-| Min-K%++ | format | 0.783 | 0.649 | 0.000 | 0.000 |
-| Min-K%++ | original | 0.813 | 0.760 | 0.210 | 0.020 |
-| Reference | format | 0.835 | 0.774 | 0.015 | 0.000 |
-| Reference | original | 0.795 | 0.757 | 0.135 | 0.015 |
-| Zlib | format | 0.622 | 0.608 | 0.050 | 0.020 |
-| Zlib | original | 0.659 | 0.665 | 0.165 | 0.070 |
+## 6. Discussion and limitations
 
-Min-K% AUC falls from 0.833 to 0.769 and its fixed-threshold F1 from 0.788 to
-0.446. Reference AUC increases from 0.795 to 0.835, yet the original low-FPR
-threshold detects very few transformed members. Therefore rank robustness and
-threshold portability are different properties.
+The results depend on which information is available to the detector. Access to the original model helps, while matching a known training corpus is a much easier task. Neither result establishes the same accuracy for detecting arbitrary pretraining examples.
 
-| comparison | delta_auc | ci_low | ci_high |
-| --- | --- | --- | --- |
-| Min-K% minus Min-K%++ (original full text) | 0.020 | -0.012 | 0.051 |
-| NLL: format minus original | -0.018 | -0.034 | -0.002 |
-| Min-K%: format minus original | -0.065 | -0.098 | -0.035 |
-| Min-K%++: format minus original | -0.030 | -0.053 | -0.008 |
-| Reference: format minus original | 0.039 | 0.027 | 0.052 |
-| Zlib: format minus original | -0.038 | -0.048 | -0.029 |
+Only one causal language model and two datasets are tested. Repeated fine-tuning differs from large-scale pretraining, and all three seeds use the same membership assignment. Exact duplicate checks cannot rule out shared mathematical templates. Syntactic rewrites cover a selected subset and do not establish equal difficulty. One false positive changes FPR by 0.5 percentage points on GSM8K and 0.83 on AG News. Bootstrap intervals do not account for new training runs or assignments.
 
-![Formatting robustness](figures/format_robustness.png)
+### Practical checklist for benchmark authors
 
-## 7. Limitations and incomplete directions
+1. Record dataset provenance, revisions and example IDs; check duplicates and related examples.
+2. Use comparable members and controls, and keep detector calibration separate from evaluation.
+3. Compare several detectors, state their access requirements and report low-FPR performance as well as AUC.
+4. Check whether thresholds still work after text or formatting changes; validate rewritten task difficulty separately.
+5. Estimate precision at realistic contamination rates. Treat detector flags as signals to investigate, not proof of exposure.
+6. Release the code, splits, configurations and measured results so others can reproduce the analysis.
 
-- One small model, one dataset, one random assignment, one training run. Bootstrap
-  CIs do not substitute for independent training seeds or model families.
-- Fine-tuning 300 examples repeatedly differs from web-scale pretraining exposure;
-  easy detection here does not validate real pretraining membership inference.
-- Ground truth means deliberate additional exposure. Controls are not certified
-  absent from original model pretraining or from semantically related material.
-- No paraphrase, translation, task-type comparison, n-gram corpus audit, matched
-  independently trained reference, shadow model, or downstream accuracy study was
-  completed. These are future work, not claimed experimental results.
-- Formatting transformations preserve textual mathematical content, but no
-  independent difficulty assessment was conducted; they do not establish
-  robustness to semantic rewrites.
-- No near-duplicate clustering or multi-seed confidence interval is provided.
-- Full logits are available locally; exact Min-K%++ may be infeasible through
-  commercial interfaces returning only generated text or a few token probabilities.
+## 7. Conclusion
 
-## 8. Practical checklist for benchmark authors
+Deliberate benchmark exposure is detectable in DistilGPT2, with stronger results on AG News in this setup. Reference-based ensembles help; output-only reconstruction is weak. Rewriting can reduce detection quality or invalidate thresholds. No preferential accuracy gain for exposed examples was demonstrated. Detection and task performance should therefore be evaluated separately.
 
-1. Record dataset provenance, release dates, revisions, and canonical example IDs.
-2. Separate detector calibration from final evaluation; freeze K, score direction,
-   and operational thresholds before inspecting final labels.
-3. Compare same-source controls and audit semantic duplicates, text length,
-   formatting, and publication-time differences.
-4. Report ROC-AUC and AP alongside low-FPR sensitivity and the actual held-out FPR
-   at a calibration-derived threshold; include prevalence and confidence intervals.
-5. Validate threshold transfer after formatting changes. For semantic rewrites,
-   additionally verify mathematical equivalence and difficulty independently.
-6. Distinguish a detector flag from proof of training membership. Seek corroboration
-   through training provenance, controlled exposure, or other independent evidence.
-7. Release exact splits, code, seeds, score tables, environment versions, and a
-   submission commit/tag while excluding credentials and restricted/large assets.
+## Reproducibility and AI assistance
 
-## 9. Contributions and provenance
-
-This is a single-author project by **Shelepov German**. The author supplied the
-research brief, local environment, downloaded GSM8K, and the initial executed
-notebook with inspection and 600-example sampling. AI assistance was used to
-implement and test the pipeline, run the local experiment, and draft analysis and
-documentation. No additional human team contributions are claimed. The author
-should review the code, conclusions, and applicable course rules before submission.
+The repository contains code, split manifests, measurements, figures and reproduction instructions. ChatGPT and Codex assisted with implementation, experiments, debugging, analysis and documentation. The author ran the notebook and all 21 tests locally; full training was not independently repeated during this check.
 
 ## References
 
-- Shi et al. (2024). [Detecting Pretraining Data from Large Language Models](https://arxiv.org/abs/2310.16789).
-- Zhang et al. (2025). [Min-K%++: Improved Baseline for Detecting Pre-Training Data from Large Language Models](https://arxiv.org/abs/2404.02936).
-- Duan et al. (2024). [Do Membership Inference Attacks Work on Large Language Models?](https://arxiv.org/abs/2402.07841).
-- [DistilGPT2](https://huggingface.co/distilbert/distilgpt2), [GSM8K](https://huggingface.co/datasets/openai/gsm8k).
-- See [SOURCES.md](SOURCES.md) for formulas, original implementations, and licenses.
+[1] Shi et al. (2024). Detecting Pretraining Data from Large Language Models. ICLR. https://arxiv.org/abs/2310.16789
+
+[2] Zhang et al. (2025). Min-K%++: Improved Baseline for Detecting Pre-Training Data from Large Language Models. ICLR. https://arxiv.org/abs/2404.02936
+
+[3] Duan et al. (2024). Do Membership Inference Attacks Work on Large Language Models? COLM. https://arxiv.org/abs/2402.07841
+
+[4] Yang et al. (2023). Rethinking Benchmark and Contamination for Language Models with Rephrased Samples. https://arxiv.org/abs/2311.04850
+
+[5] Deng et al. (2024). Investigating Data Contamination in Modern Benchmarks for Large Language Models. NAACL. https://aclanthology.org/2024.naacl-long.482/
+
+See `SOURCES.md` for model and dataset links, licenses and revisions.

@@ -1,0 +1,279 @@
+dataset,epoch,variant,scenario,method,score_column,calibration_n,n_evaluation,model,model_revision,training_seed,assignment_seed,token_cap,experiment_kind
+gsm8k,0,original,fixed_original,NLL,neg_nll,200,400,distilbert/distilgpt2,2290a62682d06624634c1f46a6ad5be0f47f38aa,42,42,512,detector
+gsm8k,0,original,fixed_original,Min-K%,mink_10,200,400,distilbert/distilgpt2,2290a62682d06624634c1f46a6ad5be0f47f38aa,42,42,512,detector
+gsm8k,0,original,fixed_original,Min-K%++,minkpp_20,200,400,distilbert/distilgpt2,2290a62682d06624634c1f46a6ad5be0f47f38aa,42,42,512,detector
+gsm8k,0,original,fixed_original,Reference,reference,200,400,distilbert/distilgpt2,2290a62682d06624634c1f46a6ad5be0f47f38aa,42,42,512,detector
+gsm8k,0,original,fixed_original,Zlib,zlib,200,400,distilbert/distilgpt2,2290a62682d06624634c1f46a6ad5be0f47f38aa,42,42,512,detector
+gsm8k,0,original,fixed_original,1-gram,overlap_1,200,400,distilbert/distilgpt2,2290a62682d06624634c1f46a6ad5be0f47f38aa,42,42,512,detector
+gsm8k,0,original,fixed_original,2-gram,overlap_2,200,400,distilbert/distilgpt2,2290a62682d06624634c1f46a6ad5be0f47f38aa,42,42,512,detector
+gsm8k,0,original,fixed_original,3-gram,overlap_3,200,400,distilbert/distilgpt2,2290a62682d06624634c1f46a6ad5be0f47f38aa,42,42,512,detector
+gsm8k,0,original,fixed_original,4-gram,overlap_4,200,400,distilbert/distilgpt2,2290a62682d06624634c1f46a6ad5be0f47f38aa,42,42,512,detector
+gsm8k,0,original,fixed_original,5-gram,overlap_5,200,400,distilbert/distilgpt2,2290a62682d06624634c1f46a6ad5be0f47f38aa,42,42,512,detector
+gsm8k,0,original,fixed_original,Jaccard,jaccard,200,400,distilbert/distilgpt2,2290a62682d06624634c1f46a6ad5be0f47f38aa,42,42,512,detector
+gsm8k,0,original,fixed_original,Semantic corpus,semantic,200,400,distilbert/distilgpt2,2290a62682d06624634c1f46a6ad5be0f47f38aa,42,42,512,detector
+gsm8k,0,original,fixed_original,Conditional mean,conditional_mean,200,400,distilbert/distilgpt2,2290a62682d06624634c1f46a6ad5be0f47f38aa,42,42,512,detector
+gsm8k,0,original,fixed_original,Conditional sum,conditional_sum,200,400,distilbert/distilgpt2,2290a62682d06624634c1f46a6ad5be0f47f38aa,42,42,512,detector
+gsm8k,0,original,fixed_original,Question only,question_mean,200,400,distilbert/distilgpt2,2290a62682d06624634c1f46a6ad5be0f47f38aa,42,42,512,detector
+gsm8k,0,original,fixed_original,Answer only,answer_mean,200,400,distilbert/distilgpt2,2290a62682d06624634c1f46a6ad5be0f47f38aa,42,42,512,detector
+gsm8k,1,original,fixed_original,NLL,neg_nll,200,400,distilbert/distilgpt2,2290a62682d06624634c1f46a6ad5be0f47f38aa,42,42,512,detector
+gsm8k,1,original,fixed_original,Min-K%,mink_10,200,400,distilbert/distilgpt2,2290a62682d06624634c1f46a6ad5be0f47f38aa,42,42,512,detector
+gsm8k,1,original,fixed_original,Min-K%++,minkpp_20,200,400,distilbert/distilgpt2,2290a62682d06624634c1f46a6ad5be0f47f38aa,42,42,512,detector
+gsm8k,1,original,fixed_original,Reference,reference,200,400,distilbert/distilgpt2,2290a62682d06624634c1f46a6ad5be0f47f38aa,42,42,512,detector
+gsm8k,1,original,fixed_original,Zlib,zlib,200,400,distilbert/distilgpt2,2290a62682d06624634c1f46a6ad5be0f47f38aa,42,42,512,detector
+gsm8k,3,original,fixed_original,NLL,neg_nll,200,400,distilbert/distilgpt2,2290a62682d06624634c1f46a6ad5be0f47f38aa,42,42,512,detector
+gsm8k,3,original,fixed_original,Min-K%,mink_10,200,400,distilbert/distilgpt2,2290a62682d06624634c1f46a6ad5be0f47f38aa,42,42,512,detector
+gsm8k,3,original,fixed_original,Min-K%++,minkpp_50,200,400,distilbert/distilgpt2,2290a62682d06624634c1f46a6ad5be0f47f38aa,42,42,512,detector
+gsm8k,3,original,fixed_original,Reference,reference,200,400,distilbert/distilgpt2,2290a62682d06624634c1f46a6ad5be0f47f38aa,42,42,512,detector
+gsm8k,3,original,fixed_original,Zlib,zlib,200,400,distilbert/distilgpt2,2290a62682d06624634c1f46a6ad5be0f47f38aa,42,42,512,detector
+gsm8k,5,original,fixed_original,NLL,neg_nll,200,400,distilbert/distilgpt2,2290a62682d06624634c1f46a6ad5be0f47f38aa,42,42,512,detector
+gsm8k,5,original,fixed_original,Min-K%,mink_10,200,400,distilbert/distilgpt2,2290a62682d06624634c1f46a6ad5be0f47f38aa,42,42,512,detector
+gsm8k,5,original,fixed_original,Min-K%++,minkpp_50,200,400,distilbert/distilgpt2,2290a62682d06624634c1f46a6ad5be0f47f38aa,42,42,512,detector
+gsm8k,5,original,fixed_original,Reference,reference,200,400,distilbert/distilgpt2,2290a62682d06624634c1f46a6ad5be0f47f38aa,42,42,512,detector
+gsm8k,5,original,fixed_original,Zlib,zlib,200,400,distilbert/distilgpt2,2290a62682d06624634c1f46a6ad5be0f47f38aa,42,42,512,detector
+gsm8k,5,original,fixed_original,1-gram,overlap_1,200,400,distilbert/distilgpt2,2290a62682d06624634c1f46a6ad5be0f47f38aa,42,42,512,detector
+gsm8k,5,original,fixed_original,2-gram,overlap_2,200,400,distilbert/distilgpt2,2290a62682d06624634c1f46a6ad5be0f47f38aa,42,42,512,detector
+gsm8k,5,original,fixed_original,3-gram,overlap_3,200,400,distilbert/distilgpt2,2290a62682d06624634c1f46a6ad5be0f47f38aa,42,42,512,detector
+gsm8k,5,original,fixed_original,4-gram,overlap_4,200,400,distilbert/distilgpt2,2290a62682d06624634c1f46a6ad5be0f47f38aa,42,42,512,detector
+gsm8k,5,original,fixed_original,5-gram,overlap_5,200,400,distilbert/distilgpt2,2290a62682d06624634c1f46a6ad5be0f47f38aa,42,42,512,detector
+gsm8k,5,original,fixed_original,Jaccard,jaccard,200,400,distilbert/distilgpt2,2290a62682d06624634c1f46a6ad5be0f47f38aa,42,42,512,detector
+gsm8k,5,original,fixed_original,Semantic corpus,semantic,200,400,distilbert/distilgpt2,2290a62682d06624634c1f46a6ad5be0f47f38aa,42,42,512,detector
+gsm8k,5,original,fixed_original,Conditional mean,conditional_mean,200,400,distilbert/distilgpt2,2290a62682d06624634c1f46a6ad5be0f47f38aa,42,42,512,detector
+gsm8k,5,original,fixed_original,Conditional sum,conditional_sum,200,400,distilbert/distilgpt2,2290a62682d06624634c1f46a6ad5be0f47f38aa,42,42,512,detector
+gsm8k,5,original,fixed_original,Question only,question_mean,200,400,distilbert/distilgpt2,2290a62682d06624634c1f46a6ad5be0f47f38aa,42,42,512,detector
+gsm8k,5,original,fixed_original,Answer only,answer_mean,200,400,distilbert/distilgpt2,2290a62682d06624634c1f46a6ad5be0f47f38aa,42,42,512,detector
+gsm8k,5,format,fixed_original,NLL,neg_nll,200,400,distilbert/distilgpt2,2290a62682d06624634c1f46a6ad5be0f47f38aa,42,42,512,detector
+gsm8k,5,format,recalibrated_threshold,NLL,neg_nll,200,400,distilbert/distilgpt2,2290a62682d06624634c1f46a6ad5be0f47f38aa,42,42,512,detector
+gsm8k,5,format,fixed_original,Min-K%,mink_10,200,400,distilbert/distilgpt2,2290a62682d06624634c1f46a6ad5be0f47f38aa,42,42,512,detector
+gsm8k,5,format,recalibrated_threshold,Min-K%,mink_10,200,400,distilbert/distilgpt2,2290a62682d06624634c1f46a6ad5be0f47f38aa,42,42,512,detector
+gsm8k,5,format,fixed_original,Min-K%++,minkpp_50,200,400,distilbert/distilgpt2,2290a62682d06624634c1f46a6ad5be0f47f38aa,42,42,512,detector
+gsm8k,5,format,recalibrated_threshold,Min-K%++,minkpp_50,200,400,distilbert/distilgpt2,2290a62682d06624634c1f46a6ad5be0f47f38aa,42,42,512,detector
+gsm8k,5,format,fixed_original,Reference,reference,200,400,distilbert/distilgpt2,2290a62682d06624634c1f46a6ad5be0f47f38aa,42,42,512,detector
+gsm8k,5,format,recalibrated_threshold,Reference,reference,200,400,distilbert/distilgpt2,2290a62682d06624634c1f46a6ad5be0f47f38aa,42,42,512,detector
+gsm8k,5,format,fixed_original,Zlib,zlib,200,400,distilbert/distilgpt2,2290a62682d06624634c1f46a6ad5be0f47f38aa,42,42,512,detector
+gsm8k,5,format,recalibrated_threshold,Zlib,zlib,200,400,distilbert/distilgpt2,2290a62682d06624634c1f46a6ad5be0f47f38aa,42,42,512,detector
+gsm8k,5,format,fixed_original,1-gram,overlap_1,200,400,distilbert/distilgpt2,2290a62682d06624634c1f46a6ad5be0f47f38aa,42,42,512,detector
+gsm8k,5,format,recalibrated_threshold,1-gram,overlap_1,200,400,distilbert/distilgpt2,2290a62682d06624634c1f46a6ad5be0f47f38aa,42,42,512,detector
+gsm8k,5,format,fixed_original,2-gram,overlap_2,200,400,distilbert/distilgpt2,2290a62682d06624634c1f46a6ad5be0f47f38aa,42,42,512,detector
+gsm8k,5,format,recalibrated_threshold,2-gram,overlap_2,200,400,distilbert/distilgpt2,2290a62682d06624634c1f46a6ad5be0f47f38aa,42,42,512,detector
+gsm8k,5,format,fixed_original,3-gram,overlap_3,200,400,distilbert/distilgpt2,2290a62682d06624634c1f46a6ad5be0f47f38aa,42,42,512,detector
+gsm8k,5,format,recalibrated_threshold,3-gram,overlap_3,200,400,distilbert/distilgpt2,2290a62682d06624634c1f46a6ad5be0f47f38aa,42,42,512,detector
+gsm8k,5,format,fixed_original,4-gram,overlap_4,200,400,distilbert/distilgpt2,2290a62682d06624634c1f46a6ad5be0f47f38aa,42,42,512,detector
+gsm8k,5,format,recalibrated_threshold,4-gram,overlap_4,200,400,distilbert/distilgpt2,2290a62682d06624634c1f46a6ad5be0f47f38aa,42,42,512,detector
+gsm8k,5,format,fixed_original,5-gram,overlap_5,200,400,distilbert/distilgpt2,2290a62682d06624634c1f46a6ad5be0f47f38aa,42,42,512,detector
+gsm8k,5,format,recalibrated_threshold,5-gram,overlap_5,200,400,distilbert/distilgpt2,2290a62682d06624634c1f46a6ad5be0f47f38aa,42,42,512,detector
+gsm8k,5,format,fixed_original,Jaccard,jaccard,200,400,distilbert/distilgpt2,2290a62682d06624634c1f46a6ad5be0f47f38aa,42,42,512,detector
+gsm8k,5,format,recalibrated_threshold,Jaccard,jaccard,200,400,distilbert/distilgpt2,2290a62682d06624634c1f46a6ad5be0f47f38aa,42,42,512,detector
+gsm8k,5,format,fixed_original,Semantic corpus,semantic,200,400,distilbert/distilgpt2,2290a62682d06624634c1f46a6ad5be0f47f38aa,42,42,512,detector
+gsm8k,5,format,recalibrated_threshold,Semantic corpus,semantic,200,400,distilbert/distilgpt2,2290a62682d06624634c1f46a6ad5be0f47f38aa,42,42,512,detector
+gsm8k,5,lexical,fixed_original,NLL,neg_nll,200,206,distilbert/distilgpt2,2290a62682d06624634c1f46a6ad5be0f47f38aa,42,42,512,detector
+gsm8k,5,lexical,recalibrated_threshold,NLL,neg_nll,121,206,distilbert/distilgpt2,2290a62682d06624634c1f46a6ad5be0f47f38aa,42,42,512,detector
+gsm8k,5,lexical,fixed_original,Min-K%,mink_10,200,206,distilbert/distilgpt2,2290a62682d06624634c1f46a6ad5be0f47f38aa,42,42,512,detector
+gsm8k,5,lexical,recalibrated_threshold,Min-K%,mink_10,121,206,distilbert/distilgpt2,2290a62682d06624634c1f46a6ad5be0f47f38aa,42,42,512,detector
+gsm8k,5,lexical,fixed_original,Min-K%++,minkpp_50,200,206,distilbert/distilgpt2,2290a62682d06624634c1f46a6ad5be0f47f38aa,42,42,512,detector
+gsm8k,5,lexical,recalibrated_threshold,Min-K%++,minkpp_50,121,206,distilbert/distilgpt2,2290a62682d06624634c1f46a6ad5be0f47f38aa,42,42,512,detector
+gsm8k,5,lexical,fixed_original,Reference,reference,200,206,distilbert/distilgpt2,2290a62682d06624634c1f46a6ad5be0f47f38aa,42,42,512,detector
+gsm8k,5,lexical,recalibrated_threshold,Reference,reference,121,206,distilbert/distilgpt2,2290a62682d06624634c1f46a6ad5be0f47f38aa,42,42,512,detector
+gsm8k,5,lexical,fixed_original,Zlib,zlib,200,206,distilbert/distilgpt2,2290a62682d06624634c1f46a6ad5be0f47f38aa,42,42,512,detector
+gsm8k,5,lexical,recalibrated_threshold,Zlib,zlib,121,206,distilbert/distilgpt2,2290a62682d06624634c1f46a6ad5be0f47f38aa,42,42,512,detector
+gsm8k,5,lexical,fixed_original,1-gram,overlap_1,200,206,distilbert/distilgpt2,2290a62682d06624634c1f46a6ad5be0f47f38aa,42,42,512,detector
+gsm8k,5,lexical,recalibrated_threshold,1-gram,overlap_1,121,206,distilbert/distilgpt2,2290a62682d06624634c1f46a6ad5be0f47f38aa,42,42,512,detector
+gsm8k,5,lexical,fixed_original,2-gram,overlap_2,200,206,distilbert/distilgpt2,2290a62682d06624634c1f46a6ad5be0f47f38aa,42,42,512,detector
+gsm8k,5,lexical,recalibrated_threshold,2-gram,overlap_2,121,206,distilbert/distilgpt2,2290a62682d06624634c1f46a6ad5be0f47f38aa,42,42,512,detector
+gsm8k,5,lexical,fixed_original,3-gram,overlap_3,200,206,distilbert/distilgpt2,2290a62682d06624634c1f46a6ad5be0f47f38aa,42,42,512,detector
+gsm8k,5,lexical,recalibrated_threshold,3-gram,overlap_3,121,206,distilbert/distilgpt2,2290a62682d06624634c1f46a6ad5be0f47f38aa,42,42,512,detector
+gsm8k,5,lexical,fixed_original,4-gram,overlap_4,200,206,distilbert/distilgpt2,2290a62682d06624634c1f46a6ad5be0f47f38aa,42,42,512,detector
+gsm8k,5,lexical,recalibrated_threshold,4-gram,overlap_4,121,206,distilbert/distilgpt2,2290a62682d06624634c1f46a6ad5be0f47f38aa,42,42,512,detector
+gsm8k,5,lexical,fixed_original,5-gram,overlap_5,200,206,distilbert/distilgpt2,2290a62682d06624634c1f46a6ad5be0f47f38aa,42,42,512,detector
+gsm8k,5,lexical,recalibrated_threshold,5-gram,overlap_5,121,206,distilbert/distilgpt2,2290a62682d06624634c1f46a6ad5be0f47f38aa,42,42,512,detector
+gsm8k,5,lexical,fixed_original,Jaccard,jaccard,200,206,distilbert/distilgpt2,2290a62682d06624634c1f46a6ad5be0f47f38aa,42,42,512,detector
+gsm8k,5,lexical,recalibrated_threshold,Jaccard,jaccard,121,206,distilbert/distilgpt2,2290a62682d06624634c1f46a6ad5be0f47f38aa,42,42,512,detector
+gsm8k,5,lexical,fixed_original,Semantic corpus,semantic,200,206,distilbert/distilgpt2,2290a62682d06624634c1f46a6ad5be0f47f38aa,42,42,512,detector
+gsm8k,5,lexical,recalibrated_threshold,Semantic corpus,semantic,121,206,distilbert/distilgpt2,2290a62682d06624634c1f46a6ad5be0f47f38aa,42,42,512,detector
+gsm8k,5,lexical,fixed_original,Conditional mean,conditional_mean,200,206,distilbert/distilgpt2,2290a62682d06624634c1f46a6ad5be0f47f38aa,42,42,512,detector
+gsm8k,5,lexical,recalibrated_threshold,Conditional mean,conditional_mean,121,206,distilbert/distilgpt2,2290a62682d06624634c1f46a6ad5be0f47f38aa,42,42,512,detector
+gsm8k,5,lexical,fixed_original,Conditional sum,conditional_sum,200,206,distilbert/distilgpt2,2290a62682d06624634c1f46a6ad5be0f47f38aa,42,42,512,detector
+gsm8k,5,lexical,recalibrated_threshold,Conditional sum,conditional_sum,121,206,distilbert/distilgpt2,2290a62682d06624634c1f46a6ad5be0f47f38aa,42,42,512,detector
+gsm8k,5,semantic,fixed_original,NLL,neg_nll,200,127,distilbert/distilgpt2,2290a62682d06624634c1f46a6ad5be0f47f38aa,42,42,512,detector
+gsm8k,5,semantic,recalibrated_threshold,NLL,neg_nll,63,127,distilbert/distilgpt2,2290a62682d06624634c1f46a6ad5be0f47f38aa,42,42,512,detector
+gsm8k,5,semantic,fixed_original,Min-K%,mink_10,200,127,distilbert/distilgpt2,2290a62682d06624634c1f46a6ad5be0f47f38aa,42,42,512,detector
+gsm8k,5,semantic,recalibrated_threshold,Min-K%,mink_10,63,127,distilbert/distilgpt2,2290a62682d06624634c1f46a6ad5be0f47f38aa,42,42,512,detector
+gsm8k,5,semantic,fixed_original,Min-K%++,minkpp_50,200,127,distilbert/distilgpt2,2290a62682d06624634c1f46a6ad5be0f47f38aa,42,42,512,detector
+gsm8k,5,semantic,recalibrated_threshold,Min-K%++,minkpp_50,63,127,distilbert/distilgpt2,2290a62682d06624634c1f46a6ad5be0f47f38aa,42,42,512,detector
+gsm8k,5,semantic,fixed_original,Reference,reference,200,127,distilbert/distilgpt2,2290a62682d06624634c1f46a6ad5be0f47f38aa,42,42,512,detector
+gsm8k,5,semantic,recalibrated_threshold,Reference,reference,63,127,distilbert/distilgpt2,2290a62682d06624634c1f46a6ad5be0f47f38aa,42,42,512,detector
+gsm8k,5,semantic,fixed_original,Zlib,zlib,200,127,distilbert/distilgpt2,2290a62682d06624634c1f46a6ad5be0f47f38aa,42,42,512,detector
+gsm8k,5,semantic,recalibrated_threshold,Zlib,zlib,63,127,distilbert/distilgpt2,2290a62682d06624634c1f46a6ad5be0f47f38aa,42,42,512,detector
+gsm8k,5,semantic,fixed_original,1-gram,overlap_1,200,127,distilbert/distilgpt2,2290a62682d06624634c1f46a6ad5be0f47f38aa,42,42,512,detector
+gsm8k,5,semantic,recalibrated_threshold,1-gram,overlap_1,63,127,distilbert/distilgpt2,2290a62682d06624634c1f46a6ad5be0f47f38aa,42,42,512,detector
+gsm8k,5,semantic,fixed_original,2-gram,overlap_2,200,127,distilbert/distilgpt2,2290a62682d06624634c1f46a6ad5be0f47f38aa,42,42,512,detector
+gsm8k,5,semantic,recalibrated_threshold,2-gram,overlap_2,63,127,distilbert/distilgpt2,2290a62682d06624634c1f46a6ad5be0f47f38aa,42,42,512,detector
+gsm8k,5,semantic,fixed_original,3-gram,overlap_3,200,127,distilbert/distilgpt2,2290a62682d06624634c1f46a6ad5be0f47f38aa,42,42,512,detector
+gsm8k,5,semantic,recalibrated_threshold,3-gram,overlap_3,63,127,distilbert/distilgpt2,2290a62682d06624634c1f46a6ad5be0f47f38aa,42,42,512,detector
+gsm8k,5,semantic,fixed_original,4-gram,overlap_4,200,127,distilbert/distilgpt2,2290a62682d06624634c1f46a6ad5be0f47f38aa,42,42,512,detector
+gsm8k,5,semantic,recalibrated_threshold,4-gram,overlap_4,63,127,distilbert/distilgpt2,2290a62682d06624634c1f46a6ad5be0f47f38aa,42,42,512,detector
+gsm8k,5,semantic,fixed_original,5-gram,overlap_5,200,127,distilbert/distilgpt2,2290a62682d06624634c1f46a6ad5be0f47f38aa,42,42,512,detector
+gsm8k,5,semantic,recalibrated_threshold,5-gram,overlap_5,63,127,distilbert/distilgpt2,2290a62682d06624634c1f46a6ad5be0f47f38aa,42,42,512,detector
+gsm8k,5,semantic,fixed_original,Jaccard,jaccard,200,127,distilbert/distilgpt2,2290a62682d06624634c1f46a6ad5be0f47f38aa,42,42,512,detector
+gsm8k,5,semantic,recalibrated_threshold,Jaccard,jaccard,63,127,distilbert/distilgpt2,2290a62682d06624634c1f46a6ad5be0f47f38aa,42,42,512,detector
+gsm8k,5,semantic,fixed_original,Semantic corpus,semantic,200,127,distilbert/distilgpt2,2290a62682d06624634c1f46a6ad5be0f47f38aa,42,42,512,detector
+gsm8k,5,semantic,recalibrated_threshold,Semantic corpus,semantic,63,127,distilbert/distilgpt2,2290a62682d06624634c1f46a6ad5be0f47f38aa,42,42,512,detector
+gsm8k,5,semantic,fixed_original,Conditional mean,conditional_mean,200,127,distilbert/distilgpt2,2290a62682d06624634c1f46a6ad5be0f47f38aa,42,42,512,detector
+gsm8k,5,semantic,recalibrated_threshold,Conditional mean,conditional_mean,63,127,distilbert/distilgpt2,2290a62682d06624634c1f46a6ad5be0f47f38aa,42,42,512,detector
+gsm8k,5,semantic,fixed_original,Conditional sum,conditional_sum,200,127,distilbert/distilgpt2,2290a62682d06624634c1f46a6ad5be0f47f38aa,42,42,512,detector
+gsm8k,5,semantic,recalibrated_threshold,Conditional sum,conditional_sum,63,127,distilbert/distilgpt2,2290a62682d06624634c1f46a6ad5be0f47f38aa,42,42,512,detector
+gsm8k,5,original,fixed_original,Length only,ensemble,200,400,distilbert/distilgpt2,2290a62682d06624634c1f46a6ad5be0f47f38aa,42,42,512,detector
+gsm8k,5,lexical,fixed_original,Length only,ensemble,200,206,distilbert/distilgpt2,2290a62682d06624634c1f46a6ad5be0f47f38aa,42,42,512,detector
+gsm8k,5,semantic,fixed_original,Length only,ensemble,200,127,distilbert/distilgpt2,2290a62682d06624634c1f46a6ad5be0f47f38aa,42,42,512,detector
+gsm8k,5,original,fixed_original,Ensemble reference-free,ensemble,200,400,distilbert/distilgpt2,2290a62682d06624634c1f46a6ad5be0f47f38aa,42,42,512,detector
+gsm8k,5,format,fixed_original,Ensemble reference-free,ensemble,200,400,distilbert/distilgpt2,2290a62682d06624634c1f46a6ad5be0f47f38aa,42,42,512,detector
+gsm8k,5,lexical,fixed_original,Ensemble reference-free,ensemble,200,206,distilbert/distilgpt2,2290a62682d06624634c1f46a6ad5be0f47f38aa,42,42,512,detector
+gsm8k,5,semantic,fixed_original,Ensemble reference-free,ensemble,200,127,distilbert/distilgpt2,2290a62682d06624634c1f46a6ad5be0f47f38aa,42,42,512,detector
+gsm8k,5,original,fixed_original,Ensemble reference-based,ensemble,200,400,distilbert/distilgpt2,2290a62682d06624634c1f46a6ad5be0f47f38aa,42,42,512,detector
+gsm8k,5,format,fixed_original,Ensemble reference-based,ensemble,200,400,distilbert/distilgpt2,2290a62682d06624634c1f46a6ad5be0f47f38aa,42,42,512,detector
+gsm8k,5,lexical,fixed_original,Ensemble reference-based,ensemble,200,206,distilbert/distilgpt2,2290a62682d06624634c1f46a6ad5be0f47f38aa,42,42,512,detector
+gsm8k,5,semantic,fixed_original,Ensemble reference-based,ensemble,200,127,distilbert/distilgpt2,2290a62682d06624634c1f46a6ad5be0f47f38aa,42,42,512,detector
+gsm8k,0,original,output_cohort,Suffix exact,suffix_exact,80,80,distilbert/distilgpt2,2290a62682d06624634c1f46a6ad5be0f47f38aa,42,42,512,detector
+gsm8k,0,original,output_cohort,Suffix overlap,suffix_overlap,80,80,distilbert/distilgpt2,2290a62682d06624634c1f46a6ad5be0f47f38aa,42,42,512,detector
+gsm8k,0,original,output_cohort,Suffix edit,suffix_edit,80,80,distilbert/distilgpt2,2290a62682d06624634c1f46a6ad5be0f47f38aa,42,42,512,detector
+gsm8k,5,original,output_cohort,Suffix exact,suffix_exact,80,80,distilbert/distilgpt2,2290a62682d06624634c1f46a6ad5be0f47f38aa,42,42,512,detector
+gsm8k,5,original,output_cohort,Suffix overlap,suffix_overlap,80,80,distilbert/distilgpt2,2290a62682d06624634c1f46a6ad5be0f47f38aa,42,42,512,detector
+gsm8k,5,original,output_cohort,Suffix edit,suffix_edit,80,80,distilbert/distilgpt2,2290a62682d06624634c1f46a6ad5be0f47f38aa,42,42,512,detector
+ag_news,0,original,fixed_original,NLL,neg_nll,160,240,distilbert/distilgpt2,2290a62682d06624634c1f46a6ad5be0f47f38aa,42,42,512,detector
+ag_news,0,original,fixed_original,Min-K%,mink_10,160,240,distilbert/distilgpt2,2290a62682d06624634c1f46a6ad5be0f47f38aa,42,42,512,detector
+ag_news,0,original,fixed_original,Min-K%++,minkpp_10,160,240,distilbert/distilgpt2,2290a62682d06624634c1f46a6ad5be0f47f38aa,42,42,512,detector
+ag_news,0,original,fixed_original,Reference,reference,160,240,distilbert/distilgpt2,2290a62682d06624634c1f46a6ad5be0f47f38aa,42,42,512,detector
+ag_news,0,original,fixed_original,Zlib,zlib,160,240,distilbert/distilgpt2,2290a62682d06624634c1f46a6ad5be0f47f38aa,42,42,512,detector
+ag_news,0,original,fixed_original,1-gram,overlap_1,160,240,distilbert/distilgpt2,2290a62682d06624634c1f46a6ad5be0f47f38aa,42,42,512,detector
+ag_news,0,original,fixed_original,2-gram,overlap_2,160,240,distilbert/distilgpt2,2290a62682d06624634c1f46a6ad5be0f47f38aa,42,42,512,detector
+ag_news,0,original,fixed_original,3-gram,overlap_3,160,240,distilbert/distilgpt2,2290a62682d06624634c1f46a6ad5be0f47f38aa,42,42,512,detector
+ag_news,0,original,fixed_original,4-gram,overlap_4,160,240,distilbert/distilgpt2,2290a62682d06624634c1f46a6ad5be0f47f38aa,42,42,512,detector
+ag_news,0,original,fixed_original,5-gram,overlap_5,160,240,distilbert/distilgpt2,2290a62682d06624634c1f46a6ad5be0f47f38aa,42,42,512,detector
+ag_news,0,original,fixed_original,Jaccard,jaccard,160,240,distilbert/distilgpt2,2290a62682d06624634c1f46a6ad5be0f47f38aa,42,42,512,detector
+ag_news,0,original,fixed_original,Semantic corpus,semantic,160,240,distilbert/distilgpt2,2290a62682d06624634c1f46a6ad5be0f47f38aa,42,42,512,detector
+ag_news,0,original,fixed_original,Conditional mean,conditional_mean,160,240,distilbert/distilgpt2,2290a62682d06624634c1f46a6ad5be0f47f38aa,42,42,512,detector
+ag_news,0,original,fixed_original,Conditional sum,conditional_sum,160,240,distilbert/distilgpt2,2290a62682d06624634c1f46a6ad5be0f47f38aa,42,42,512,detector
+ag_news,1,original,fixed_original,NLL,neg_nll,160,240,distilbert/distilgpt2,2290a62682d06624634c1f46a6ad5be0f47f38aa,42,42,512,detector
+ag_news,1,original,fixed_original,Min-K%,mink_50,160,240,distilbert/distilgpt2,2290a62682d06624634c1f46a6ad5be0f47f38aa,42,42,512,detector
+ag_news,1,original,fixed_original,Min-K%++,minkpp_50,160,240,distilbert/distilgpt2,2290a62682d06624634c1f46a6ad5be0f47f38aa,42,42,512,detector
+ag_news,1,original,fixed_original,Reference,reference,160,240,distilbert/distilgpt2,2290a62682d06624634c1f46a6ad5be0f47f38aa,42,42,512,detector
+ag_news,1,original,fixed_original,Zlib,zlib,160,240,distilbert/distilgpt2,2290a62682d06624634c1f46a6ad5be0f47f38aa,42,42,512,detector
+ag_news,3,original,fixed_original,NLL,neg_nll,160,240,distilbert/distilgpt2,2290a62682d06624634c1f46a6ad5be0f47f38aa,42,42,512,detector
+ag_news,3,original,fixed_original,Min-K%,mink_50,160,240,distilbert/distilgpt2,2290a62682d06624634c1f46a6ad5be0f47f38aa,42,42,512,detector
+ag_news,3,original,fixed_original,Min-K%++,minkpp_50,160,240,distilbert/distilgpt2,2290a62682d06624634c1f46a6ad5be0f47f38aa,42,42,512,detector
+ag_news,3,original,fixed_original,Reference,reference,160,240,distilbert/distilgpt2,2290a62682d06624634c1f46a6ad5be0f47f38aa,42,42,512,detector
+ag_news,3,original,fixed_original,Zlib,zlib,160,240,distilbert/distilgpt2,2290a62682d06624634c1f46a6ad5be0f47f38aa,42,42,512,detector
+ag_news,5,original,fixed_original,NLL,neg_nll,160,240,distilbert/distilgpt2,2290a62682d06624634c1f46a6ad5be0f47f38aa,42,42,512,detector
+ag_news,5,original,fixed_original,Min-K%,mink_50,160,240,distilbert/distilgpt2,2290a62682d06624634c1f46a6ad5be0f47f38aa,42,42,512,detector
+ag_news,5,original,fixed_original,Min-K%++,minkpp_50,160,240,distilbert/distilgpt2,2290a62682d06624634c1f46a6ad5be0f47f38aa,42,42,512,detector
+ag_news,5,original,fixed_original,Reference,reference,160,240,distilbert/distilgpt2,2290a62682d06624634c1f46a6ad5be0f47f38aa,42,42,512,detector
+ag_news,5,original,fixed_original,Zlib,zlib,160,240,distilbert/distilgpt2,2290a62682d06624634c1f46a6ad5be0f47f38aa,42,42,512,detector
+ag_news,5,original,fixed_original,1-gram,overlap_1,160,240,distilbert/distilgpt2,2290a62682d06624634c1f46a6ad5be0f47f38aa,42,42,512,detector
+ag_news,5,original,fixed_original,2-gram,overlap_2,160,240,distilbert/distilgpt2,2290a62682d06624634c1f46a6ad5be0f47f38aa,42,42,512,detector
+ag_news,5,original,fixed_original,3-gram,overlap_3,160,240,distilbert/distilgpt2,2290a62682d06624634c1f46a6ad5be0f47f38aa,42,42,512,detector
+ag_news,5,original,fixed_original,4-gram,overlap_4,160,240,distilbert/distilgpt2,2290a62682d06624634c1f46a6ad5be0f47f38aa,42,42,512,detector
+ag_news,5,original,fixed_original,5-gram,overlap_5,160,240,distilbert/distilgpt2,2290a62682d06624634c1f46a6ad5be0f47f38aa,42,42,512,detector
+ag_news,5,original,fixed_original,Jaccard,jaccard,160,240,distilbert/distilgpt2,2290a62682d06624634c1f46a6ad5be0f47f38aa,42,42,512,detector
+ag_news,5,original,fixed_original,Semantic corpus,semantic,160,240,distilbert/distilgpt2,2290a62682d06624634c1f46a6ad5be0f47f38aa,42,42,512,detector
+ag_news,5,original,fixed_original,Conditional mean,conditional_mean,160,240,distilbert/distilgpt2,2290a62682d06624634c1f46a6ad5be0f47f38aa,42,42,512,detector
+ag_news,5,original,fixed_original,Conditional sum,conditional_sum,160,240,distilbert/distilgpt2,2290a62682d06624634c1f46a6ad5be0f47f38aa,42,42,512,detector
+ag_news,5,format,fixed_original,NLL,neg_nll,160,240,distilbert/distilgpt2,2290a62682d06624634c1f46a6ad5be0f47f38aa,42,42,512,detector
+ag_news,5,format,recalibrated_threshold,NLL,neg_nll,160,240,distilbert/distilgpt2,2290a62682d06624634c1f46a6ad5be0f47f38aa,42,42,512,detector
+ag_news,5,format,fixed_original,Min-K%,mink_50,160,240,distilbert/distilgpt2,2290a62682d06624634c1f46a6ad5be0f47f38aa,42,42,512,detector
+ag_news,5,format,recalibrated_threshold,Min-K%,mink_50,160,240,distilbert/distilgpt2,2290a62682d06624634c1f46a6ad5be0f47f38aa,42,42,512,detector
+ag_news,5,format,fixed_original,Min-K%++,minkpp_50,160,240,distilbert/distilgpt2,2290a62682d06624634c1f46a6ad5be0f47f38aa,42,42,512,detector
+ag_news,5,format,recalibrated_threshold,Min-K%++,minkpp_50,160,240,distilbert/distilgpt2,2290a62682d06624634c1f46a6ad5be0f47f38aa,42,42,512,detector
+ag_news,5,format,fixed_original,Reference,reference,160,240,distilbert/distilgpt2,2290a62682d06624634c1f46a6ad5be0f47f38aa,42,42,512,detector
+ag_news,5,format,recalibrated_threshold,Reference,reference,160,240,distilbert/distilgpt2,2290a62682d06624634c1f46a6ad5be0f47f38aa,42,42,512,detector
+ag_news,5,format,fixed_original,Zlib,zlib,160,240,distilbert/distilgpt2,2290a62682d06624634c1f46a6ad5be0f47f38aa,42,42,512,detector
+ag_news,5,format,recalibrated_threshold,Zlib,zlib,160,240,distilbert/distilgpt2,2290a62682d06624634c1f46a6ad5be0f47f38aa,42,42,512,detector
+ag_news,5,format,fixed_original,1-gram,overlap_1,160,240,distilbert/distilgpt2,2290a62682d06624634c1f46a6ad5be0f47f38aa,42,42,512,detector
+ag_news,5,format,recalibrated_threshold,1-gram,overlap_1,160,240,distilbert/distilgpt2,2290a62682d06624634c1f46a6ad5be0f47f38aa,42,42,512,detector
+ag_news,5,format,fixed_original,2-gram,overlap_2,160,240,distilbert/distilgpt2,2290a62682d06624634c1f46a6ad5be0f47f38aa,42,42,512,detector
+ag_news,5,format,recalibrated_threshold,2-gram,overlap_2,160,240,distilbert/distilgpt2,2290a62682d06624634c1f46a6ad5be0f47f38aa,42,42,512,detector
+ag_news,5,format,fixed_original,3-gram,overlap_3,160,240,distilbert/distilgpt2,2290a62682d06624634c1f46a6ad5be0f47f38aa,42,42,512,detector
+ag_news,5,format,recalibrated_threshold,3-gram,overlap_3,160,240,distilbert/distilgpt2,2290a62682d06624634c1f46a6ad5be0f47f38aa,42,42,512,detector
+ag_news,5,format,fixed_original,4-gram,overlap_4,160,240,distilbert/distilgpt2,2290a62682d06624634c1f46a6ad5be0f47f38aa,42,42,512,detector
+ag_news,5,format,recalibrated_threshold,4-gram,overlap_4,160,240,distilbert/distilgpt2,2290a62682d06624634c1f46a6ad5be0f47f38aa,42,42,512,detector
+ag_news,5,format,fixed_original,5-gram,overlap_5,160,240,distilbert/distilgpt2,2290a62682d06624634c1f46a6ad5be0f47f38aa,42,42,512,detector
+ag_news,5,format,recalibrated_threshold,5-gram,overlap_5,160,240,distilbert/distilgpt2,2290a62682d06624634c1f46a6ad5be0f47f38aa,42,42,512,detector
+ag_news,5,format,fixed_original,Jaccard,jaccard,160,240,distilbert/distilgpt2,2290a62682d06624634c1f46a6ad5be0f47f38aa,42,42,512,detector
+ag_news,5,format,recalibrated_threshold,Jaccard,jaccard,160,240,distilbert/distilgpt2,2290a62682d06624634c1f46a6ad5be0f47f38aa,42,42,512,detector
+ag_news,5,format,fixed_original,Semantic corpus,semantic,160,240,distilbert/distilgpt2,2290a62682d06624634c1f46a6ad5be0f47f38aa,42,42,512,detector
+ag_news,5,format,recalibrated_threshold,Semantic corpus,semantic,160,240,distilbert/distilgpt2,2290a62682d06624634c1f46a6ad5be0f47f38aa,42,42,512,detector
+ag_news,5,original,fixed_original,Length only,ensemble,160,240,distilbert/distilgpt2,2290a62682d06624634c1f46a6ad5be0f47f38aa,42,42,512,detector
+ag_news,5,original,fixed_original,Ensemble reference-free,ensemble,160,240,distilbert/distilgpt2,2290a62682d06624634c1f46a6ad5be0f47f38aa,42,42,512,detector
+ag_news,5,format,fixed_original,Ensemble reference-free,ensemble,160,240,distilbert/distilgpt2,2290a62682d06624634c1f46a6ad5be0f47f38aa,42,42,512,detector
+ag_news,5,original,fixed_original,Ensemble reference-based,ensemble,160,240,distilbert/distilgpt2,2290a62682d06624634c1f46a6ad5be0f47f38aa,42,42,512,detector
+ag_news,5,format,fixed_original,Ensemble reference-based,ensemble,160,240,distilbert/distilgpt2,2290a62682d06624634c1f46a6ad5be0f47f38aa,42,42,512,detector
+ag_news,0,original,output_cohort,Suffix exact,suffix_exact,80,80,distilbert/distilgpt2,2290a62682d06624634c1f46a6ad5be0f47f38aa,42,42,512,detector
+ag_news,0,original,output_cohort,Suffix overlap,suffix_overlap,80,80,distilbert/distilgpt2,2290a62682d06624634c1f46a6ad5be0f47f38aa,42,42,512,detector
+ag_news,0,original,output_cohort,Suffix edit,suffix_edit,80,80,distilbert/distilgpt2,2290a62682d06624634c1f46a6ad5be0f47f38aa,42,42,512,detector
+ag_news,5,original,output_cohort,Suffix exact,suffix_exact,80,80,distilbert/distilgpt2,2290a62682d06624634c1f46a6ad5be0f47f38aa,42,42,512,detector
+ag_news,5,original,output_cohort,Suffix overlap,suffix_overlap,80,80,distilbert/distilgpt2,2290a62682d06624634c1f46a6ad5be0f47f38aa,42,42,512,detector
+ag_news,5,original,output_cohort,Suffix edit,suffix_edit,80,80,distilbert/distilgpt2,2290a62682d06624634c1f46a6ad5be0f47f38aa,42,42,512,detector
+gsm8k,1,original,independent_training_seed,NLL,neg_nll,200,400,distilbert/distilgpt2,2290a62682d06624634c1f46a6ad5be0f47f38aa,123,42,512,detector
+gsm8k,1,original,independent_training_seed,Min-K%,mink_10,200,400,distilbert/distilgpt2,2290a62682d06624634c1f46a6ad5be0f47f38aa,123,42,512,detector
+gsm8k,1,original,independent_training_seed,Min-K%++,minkpp_20,200,400,distilbert/distilgpt2,2290a62682d06624634c1f46a6ad5be0f47f38aa,123,42,512,detector
+gsm8k,1,original,independent_training_seed,Reference,reference,200,400,distilbert/distilgpt2,2290a62682d06624634c1f46a6ad5be0f47f38aa,123,42,512,detector
+gsm8k,1,original,independent_training_seed,Zlib,zlib,200,400,distilbert/distilgpt2,2290a62682d06624634c1f46a6ad5be0f47f38aa,123,42,512,detector
+gsm8k,3,original,independent_training_seed,NLL,neg_nll,200,400,distilbert/distilgpt2,2290a62682d06624634c1f46a6ad5be0f47f38aa,123,42,512,detector
+gsm8k,3,original,independent_training_seed,Min-K%,mink_10,200,400,distilbert/distilgpt2,2290a62682d06624634c1f46a6ad5be0f47f38aa,123,42,512,detector
+gsm8k,3,original,independent_training_seed,Min-K%++,minkpp_50,200,400,distilbert/distilgpt2,2290a62682d06624634c1f46a6ad5be0f47f38aa,123,42,512,detector
+gsm8k,3,original,independent_training_seed,Reference,reference,200,400,distilbert/distilgpt2,2290a62682d06624634c1f46a6ad5be0f47f38aa,123,42,512,detector
+gsm8k,3,original,independent_training_seed,Zlib,zlib,200,400,distilbert/distilgpt2,2290a62682d06624634c1f46a6ad5be0f47f38aa,123,42,512,detector
+gsm8k,5,original,independent_training_seed,NLL,neg_nll,200,400,distilbert/distilgpt2,2290a62682d06624634c1f46a6ad5be0f47f38aa,123,42,512,detector
+gsm8k,5,original,independent_training_seed,Min-K%,mink_10,200,400,distilbert/distilgpt2,2290a62682d06624634c1f46a6ad5be0f47f38aa,123,42,512,detector
+gsm8k,5,original,independent_training_seed,Min-K%++,minkpp_50,200,400,distilbert/distilgpt2,2290a62682d06624634c1f46a6ad5be0f47f38aa,123,42,512,detector
+gsm8k,5,original,independent_training_seed,Reference,reference,200,400,distilbert/distilgpt2,2290a62682d06624634c1f46a6ad5be0f47f38aa,123,42,512,detector
+gsm8k,5,original,independent_training_seed,Zlib,zlib,200,400,distilbert/distilgpt2,2290a62682d06624634c1f46a6ad5be0f47f38aa,123,42,512,detector
+gsm8k,1,original,independent_training_seed,NLL,neg_nll,200,400,distilbert/distilgpt2,2290a62682d06624634c1f46a6ad5be0f47f38aa,2026,42,512,detector
+gsm8k,1,original,independent_training_seed,Min-K%,mink_10,200,400,distilbert/distilgpt2,2290a62682d06624634c1f46a6ad5be0f47f38aa,2026,42,512,detector
+gsm8k,1,original,independent_training_seed,Min-K%++,minkpp_50,200,400,distilbert/distilgpt2,2290a62682d06624634c1f46a6ad5be0f47f38aa,2026,42,512,detector
+gsm8k,1,original,independent_training_seed,Reference,reference,200,400,distilbert/distilgpt2,2290a62682d06624634c1f46a6ad5be0f47f38aa,2026,42,512,detector
+gsm8k,1,original,independent_training_seed,Zlib,zlib,200,400,distilbert/distilgpt2,2290a62682d06624634c1f46a6ad5be0f47f38aa,2026,42,512,detector
+gsm8k,3,original,independent_training_seed,NLL,neg_nll,200,400,distilbert/distilgpt2,2290a62682d06624634c1f46a6ad5be0f47f38aa,2026,42,512,detector
+gsm8k,3,original,independent_training_seed,Min-K%,mink_10,200,400,distilbert/distilgpt2,2290a62682d06624634c1f46a6ad5be0f47f38aa,2026,42,512,detector
+gsm8k,3,original,independent_training_seed,Min-K%++,minkpp_50,200,400,distilbert/distilgpt2,2290a62682d06624634c1f46a6ad5be0f47f38aa,2026,42,512,detector
+gsm8k,3,original,independent_training_seed,Reference,reference,200,400,distilbert/distilgpt2,2290a62682d06624634c1f46a6ad5be0f47f38aa,2026,42,512,detector
+gsm8k,3,original,independent_training_seed,Zlib,zlib,200,400,distilbert/distilgpt2,2290a62682d06624634c1f46a6ad5be0f47f38aa,2026,42,512,detector
+gsm8k,5,original,independent_training_seed,NLL,neg_nll,200,400,distilbert/distilgpt2,2290a62682d06624634c1f46a6ad5be0f47f38aa,2026,42,512,detector
+gsm8k,5,original,independent_training_seed,Min-K%,mink_10,200,400,distilbert/distilgpt2,2290a62682d06624634c1f46a6ad5be0f47f38aa,2026,42,512,detector
+gsm8k,5,original,independent_training_seed,Min-K%++,minkpp_50,200,400,distilbert/distilgpt2,2290a62682d06624634c1f46a6ad5be0f47f38aa,2026,42,512,detector
+gsm8k,5,original,independent_training_seed,Reference,reference,200,400,distilbert/distilgpt2,2290a62682d06624634c1f46a6ad5be0f47f38aa,2026,42,512,detector
+gsm8k,5,original,independent_training_seed,Zlib,zlib,200,400,distilbert/distilgpt2,2290a62682d06624634c1f46a6ad5be0f47f38aa,2026,42,512,detector
+ag_news,1,original,independent_training_seed,NLL,neg_nll,160,240,distilbert/distilgpt2,2290a62682d06624634c1f46a6ad5be0f47f38aa,123,42,512,detector
+ag_news,1,original,independent_training_seed,Min-K%,mink_50,160,240,distilbert/distilgpt2,2290a62682d06624634c1f46a6ad5be0f47f38aa,123,42,512,detector
+ag_news,1,original,independent_training_seed,Min-K%++,minkpp_50,160,240,distilbert/distilgpt2,2290a62682d06624634c1f46a6ad5be0f47f38aa,123,42,512,detector
+ag_news,1,original,independent_training_seed,Reference,reference,160,240,distilbert/distilgpt2,2290a62682d06624634c1f46a6ad5be0f47f38aa,123,42,512,detector
+ag_news,1,original,independent_training_seed,Zlib,zlib,160,240,distilbert/distilgpt2,2290a62682d06624634c1f46a6ad5be0f47f38aa,123,42,512,detector
+ag_news,3,original,independent_training_seed,NLL,neg_nll,160,240,distilbert/distilgpt2,2290a62682d06624634c1f46a6ad5be0f47f38aa,123,42,512,detector
+ag_news,3,original,independent_training_seed,Min-K%,mink_50,160,240,distilbert/distilgpt2,2290a62682d06624634c1f46a6ad5be0f47f38aa,123,42,512,detector
+ag_news,3,original,independent_training_seed,Min-K%++,minkpp_50,160,240,distilbert/distilgpt2,2290a62682d06624634c1f46a6ad5be0f47f38aa,123,42,512,detector
+ag_news,3,original,independent_training_seed,Reference,reference,160,240,distilbert/distilgpt2,2290a62682d06624634c1f46a6ad5be0f47f38aa,123,42,512,detector
+ag_news,3,original,independent_training_seed,Zlib,zlib,160,240,distilbert/distilgpt2,2290a62682d06624634c1f46a6ad5be0f47f38aa,123,42,512,detector
+ag_news,5,original,independent_training_seed,NLL,neg_nll,160,240,distilbert/distilgpt2,2290a62682d06624634c1f46a6ad5be0f47f38aa,123,42,512,detector
+ag_news,5,original,independent_training_seed,Min-K%,mink_50,160,240,distilbert/distilgpt2,2290a62682d06624634c1f46a6ad5be0f47f38aa,123,42,512,detector
+ag_news,5,original,independent_training_seed,Min-K%++,minkpp_50,160,240,distilbert/distilgpt2,2290a62682d06624634c1f46a6ad5be0f47f38aa,123,42,512,detector
+ag_news,5,original,independent_training_seed,Reference,reference,160,240,distilbert/distilgpt2,2290a62682d06624634c1f46a6ad5be0f47f38aa,123,42,512,detector
+ag_news,5,original,independent_training_seed,Zlib,zlib,160,240,distilbert/distilgpt2,2290a62682d06624634c1f46a6ad5be0f47f38aa,123,42,512,detector
+ag_news,1,original,independent_training_seed,NLL,neg_nll,160,240,distilbert/distilgpt2,2290a62682d06624634c1f46a6ad5be0f47f38aa,2026,42,512,detector
+ag_news,1,original,independent_training_seed,Min-K%,mink_50,160,240,distilbert/distilgpt2,2290a62682d06624634c1f46a6ad5be0f47f38aa,2026,42,512,detector
+ag_news,1,original,independent_training_seed,Min-K%++,minkpp_50,160,240,distilbert/distilgpt2,2290a62682d06624634c1f46a6ad5be0f47f38aa,2026,42,512,detector
+ag_news,1,original,independent_training_seed,Reference,reference,160,240,distilbert/distilgpt2,2290a62682d06624634c1f46a6ad5be0f47f38aa,2026,42,512,detector
+ag_news,1,original,independent_training_seed,Zlib,zlib,160,240,distilbert/distilgpt2,2290a62682d06624634c1f46a6ad5be0f47f38aa,2026,42,512,detector
+ag_news,3,original,independent_training_seed,NLL,neg_nll,160,240,distilbert/distilgpt2,2290a62682d06624634c1f46a6ad5be0f47f38aa,2026,42,512,detector
+ag_news,3,original,independent_training_seed,Min-K%,mink_50,160,240,distilbert/distilgpt2,2290a62682d06624634c1f46a6ad5be0f47f38aa,2026,42,512,detector
+ag_news,3,original,independent_training_seed,Min-K%++,minkpp_50,160,240,distilbert/distilgpt2,2290a62682d06624634c1f46a6ad5be0f47f38aa,2026,42,512,detector
+ag_news,3,original,independent_training_seed,Reference,reference,160,240,distilbert/distilgpt2,2290a62682d06624634c1f46a6ad5be0f47f38aa,2026,42,512,detector
+ag_news,3,original,independent_training_seed,Zlib,zlib,160,240,distilbert/distilgpt2,2290a62682d06624634c1f46a6ad5be0f47f38aa,2026,42,512,detector
+ag_news,5,original,independent_training_seed,NLL,neg_nll,160,240,distilbert/distilgpt2,2290a62682d06624634c1f46a6ad5be0f47f38aa,2026,42,512,detector
+ag_news,5,original,independent_training_seed,Min-K%,mink_50,160,240,distilbert/distilgpt2,2290a62682d06624634c1f46a6ad5be0f47f38aa,2026,42,512,detector
+ag_news,5,original,independent_training_seed,Min-K%++,minkpp_50,160,240,distilbert/distilgpt2,2290a62682d06624634c1f46a6ad5be0f47f38aa,2026,42,512,detector
+ag_news,5,original,independent_training_seed,Reference,reference,160,240,distilbert/distilgpt2,2290a62682d06624634c1f46a6ad5be0f47f38aa,2026,42,512,detector
+ag_news,5,original,independent_training_seed,Zlib,zlib,160,240,distilbert/distilgpt2,2290a62682d06624634c1f46a6ad5be0f47f38aa,2026,42,512,detector
+ag_news,0,original,paired_task_evaluation,Task accuracy,correct,0,240,distilbert/distilgpt2,2290a62682d06624634c1f46a6ad5be0f47f38aa,42,42,512,downstream
+ag_news,5,format,paired_task_evaluation,Task accuracy,correct,0,240,distilbert/distilgpt2,2290a62682d06624634c1f46a6ad5be0f47f38aa,42,42,512,downstream
+ag_news,5,original,paired_task_evaluation,Task accuracy,correct,0,240,distilbert/distilgpt2,2290a62682d06624634c1f46a6ad5be0f47f38aa,42,42,512,downstream
+gsm8k,0,original,paired_task_evaluation,Task accuracy,correct,0,127,distilbert/distilgpt2,2290a62682d06624634c1f46a6ad5be0f47f38aa,42,42,512,downstream
+gsm8k,5,original,paired_task_evaluation,Task accuracy,correct,0,127,distilbert/distilgpt2,2290a62682d06624634c1f46a6ad5be0f47f38aa,42,42,512,downstream
+gsm8k,5,semantic,paired_task_evaluation,Task accuracy,correct,0,127,distilbert/distilgpt2,2290a62682d06624634c1f46a6ad5be0f47f38aa,42,42,512,downstream

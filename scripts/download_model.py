@@ -1,4 +1,4 @@
-"""Download only the pinned model and tokenizer, to an ignored local directory."""
+"""Download the pretrained model and tokenizer."""
 import sys
 from pathlib import Path
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))

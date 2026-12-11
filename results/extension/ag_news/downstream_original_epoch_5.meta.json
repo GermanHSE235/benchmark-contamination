@@ -1,0 +1,16 @@
+{
+  "frame_sha256": "cc7b909b859e7f230a658e5189247d6a76945c88f83d857abcea9ddaea1d1db0",
+  "signature": {
+    "model_sha256": "a029495fbc2cdeb9dffa0ec1e2f16357d504eae5e95bcd08a748973b2f77154f",
+    "epoch": 5,
+    "max_length": 512,
+    "dataset": "ag_news",
+    "implementation": "extension-v1",
+    "method": "task",
+    "variant": "original",
+    "max_new_tokens": 128,
+    "label_scoring": "sum_logp",
+    "decoding": "greedy"
+  },
+  "n": 240
+}

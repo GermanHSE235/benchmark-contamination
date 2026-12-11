@@ -1,0 +1,31 @@
+{
+  "seed": 2026,
+  "model": "distilbert/distilgpt2",
+  "model_revision": "2290a62682d06624634c1f46a6ad5be0f47f38aa",
+  "dataset_revision": "740312add88f781978c0658806c59bc2815b9866",
+  "n_samples": 400,
+  "calibration_per_class": 80,
+  "max_length": 512,
+  "batch_size": 4,
+  "accumulation_steps": 4,
+  "learning_rate": 5e-05,
+  "weight_decay": 0.01,
+  "epochs": 5,
+  "checkpoints": [
+    0,
+    1,
+    3,
+    5
+  ],
+  "ks": [
+    10,
+    20,
+    30,
+    50
+  ],
+  "bootstrap_samples": 1000,
+  "dataset": "ag_news",
+  "assignment_seed": 42,
+  "training_seed": 2026,
+  "frame_sha256": "a1290ad490f2142ca173a9fe8b57b075dc410ba24b43001034c2c8f03ccd25ef"
+}

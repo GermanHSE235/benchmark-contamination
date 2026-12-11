@@ -1,0 +1,13 @@
+{
+  "frame_sha256": "cd3557cab5ee684af74b730f981b22a4f616779650347b0b57594c8fdd06198f",
+  "signature": {
+    "model_sha256": "4097e0b944fd5382580d17ab47047d302ee4418853dc8368decc5e22ec907289",
+    "epoch": 5,
+    "max_length": 512,
+    "dataset": "gsm8k",
+    "implementation": "extension-v1",
+    "method": "conditional",
+    "variant": "original"
+  },
+  "n": 600
+}
